@@ -1,0 +1,236 @@
+region,row,confidence,name,name_alt,address,current_category,suggested_value,suggested_category,all_keywords_in_name
+tw,6,medium,貓空纜車動物園南站 Maokong Gondola Taipei Zoo South Station,貓空纜車動物園南站 動物園南 Taipei Zoo South tung vud ienˇ namˇ zam Tōng-bu̍t-hn̂g-lâm Tōng-bu̍t-hn̂g Lâm 动物园南 dòng wù yuán nán 貓空纜車動物園內站,"新光路二段 30-2, 臺北市, 116",aerialway=station,zoo,tourism=zoo,zoo
+tw,7,medium,貓空纜車動物園站,Maokong Gondola Taipei Zoo Station ㄇㄠㄎㄨㄥㄌㄢˇㄔㄜㄉㄨㄥˋㄨˋㄩㄢˊㄓㄢˋ 猫空缆车动物园站 māokōnglǎnchēdòngwùyuánzhàn,"新光路二段, 台北市, 10448",aerialway=station,zoo,tourism=zoo,zoo
+tw,47,medium,桃園國際機場第二航廈 Gate C5,Gate C5,"桃園市大園區, 桃園市, 337",aeroway=terminal,gate,unknown=gate,gate
+tw,50,medium,登機門 13 Gate 13 (TSA),登機門 12 Gate 12 (TSA),"台北松山機場, 台北市",aeroway=terminal,gate,unknown=gate,gate
+tw,98,medium,Playground 南村劇場.青鳥.有.設計,PLAYground 南村劇場 青鳥,"56 松勤街, 信義區, 11049",amenity=arts_centre,playground,leisure=playground,playground
+tw,104,medium,Tamsui Art Gallery,,"中正路298號, 新北市, 251",amenity=arts_centre,gallery,tourism=gallery,gallery
+tw,106,medium,The Escape Artist gallery,,"Taipei, Taipei City",amenity=arts_centre,gallery,tourism=gallery,gallery
+tw,147,medium,台北當代藝術館 MoCA Taipei,台北當代藝術館 Museum zeitgenössischer Kunst Museum of Contemporary Art Taipei 台北現代美術館 Tâi-pak Tong-tāi Gē-su̍t-koán Tâi-pak Tong-tāi Gē-su̍t-kuán Táiběi Dāngdài Yìshùguǎn,"長安西路39號, 台北市, 103",amenity=arts_centre,museum,tourism=museum,museum
+tw,157,medium,國家戲劇院 National Theater,國家戲劇院 National Theatre 国家劇場 Kok-ka Hì-kio̍k-īⁿ Kok-ka Hì-kio̍k-īnn 国家戏剧院 National Theater,"中山南路21之1號, 臺北市, 臺灣 100",amenity=arts_centre,theatre,amenity=theatre,theatre
+tw,264,medium,藝起玩秘密基地 Artxtoyxtogether Gallery Space Sallon,,"思源路87巷8弄12號, 新北市, 242",amenity=arts_centre,gallery,tourism=gallery,gallery
+tw,272,medium,輔仁大學藝文中心   Center for the Arts   Fu Jen Catholic University,輔仁大學 輔仁大學影傳系第28屆畢展 花期 天主教輔仁大學僑、港、澳招生辦公室 輔仁大學餐旅管理學系碩士班/碩專班 輔仁大學原資中心-Faloco部落 輔印曦望-2025 輔仁大學海外服務學習印度團隊 輔仁大學學士後Ai創新應用多元培力專班,"中正路510號輔仁大學, 新北市, 242",amenity=arts_centre,university,amenity=university,university
+tw,290,medium,中國信託商業銀行Atm,中國信託商業銀行 CTBC Bank Tiong-kok Sìn-thok Siong-gia̍p Gûn-hâng,"重慶南路一段86號, 台北市, 100",amenity=atm,bank,amenity=bank,bank
+tw,299,high,台新銀行 ATM,Taishin International Bank Tâi-sin Kok-chè Siong-gia̍p Gîn-hâng 台新國際商業銀行 Tâi-sin Kok-tsè Siong-gia̍p Gîn-hâng,"保安街二段 215, 新北市, 238",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,372,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 328, Songjiang Road, Zhongshan District, Taipei City 104, Taiwan, R.O.C., 台北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,381,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 60, Section 1, Yuanhuan N. Road, Fengyuan District, Taichung City 420, Taiwan, R.O.C, 台中市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,383,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 150, Minzu Rd., East Dist., Hsinchu City 300, Taiwan (R.O.C.), 新竹市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,390,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 245, Zhongzheng Road, Xinzhuang District, New Taipei City 242, Taiwan, R.O.C., 新北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,417,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng 華南商業銀行 Hua Nan Commercial Bank Hoâ-lâm Siong-gia̍p Gîn-hâng Huâ-lâm Siong-gia̍p Gîn-hâng,"No. 656-1, Section 4, Bade Road, Songshan District, Taipei City 105, Taiwan, R.O.C., 台北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,423,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 126, Section 4, Nanjing E. Road, Songshan District, Taipei City 105, Taiwan, R.O.C., 台北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,440,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 9-1, Jiuquan Street, Datong District, Taipei City 103, Taiwan, R.O.C., 台北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,511,high,國泰世華商業銀行-ATM,國泰世華商業銀行 Cathay United Bank Kok-thài Sè-hoâ Siong-gia̍p Gîn-hâng Kok-thài Sè-huâ Siong-gia̍p Gîn-hâng,"No. 218, Section 2, Dunhua S. Road, Daan District, Taipei City 106, Taiwan, R.O.C., 台北市",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,535,medium,彰化商業銀行,Chang Hwa Bank Chiong-hòa Siong-gia̍p Gîn-hâng Tsiong-huà Siong-gia̍p Gîn-hâng,"中正路 74, 屏東縣, 台灣省",amenity=atm,bank,amenity=bank,bank
+tw,536,medium,彰化商業銀行,Chang Hwa Bank Chiong-hòa Siong-gia̍p Gîn-hâng Tsiong-huà Siong-gia̍p Gîn-hâng,"石門路6號, 牡丹鄉, 屏東縣 945",amenity=atm,bank,amenity=bank,bank
+tw,547,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"235 新北市中和區興南路一段20號B1樓, 235",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,558,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"106 台北市大安區信義路二段134號, 106",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,563,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"300 新竹市東區大學路1001號, 300",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,566,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"220 新北市板橋區中山路二段101號, 220",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,567,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"420 台中市豐原區中正路543號, 420",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,569,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"235 新北市中和區中正路702號, 235",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,573,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"104 台北市中山區民生東路三段49號, 104",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,574,high,玉山商業銀行-ATM,玉山商業銀行 E.SUN Commercial Bank Gio̍k-san Siong-gia̍p Gîn-hâng,"324 桃園市平鎮區民族路二段33號, 324",amenity=atm,bank,amenity=bank,"bank,atm"
+tw,985,medium,Le vin CAFE,,"211 Daan Road,Sec.1, Da’an District, 臺灣省 106",amenity=bar,cafe,amenity=cafe,cafe
+tw,1049,medium,Tequila Pub,,"光華街18巷4號, 新竹市, 300",amenity=bar,pub,amenity=pub,pub
+tw,1060,medium,The Secret Garden,,"2樓 31-33 成都路10巷, 萬華區, 台北 108",amenity=bar,garden,leisure=garden,garden
+tw,1083,high,Yesterday Is Not Today 言吧 (Cafe & Bar),Yesterday Is Not Today Cafe & Bar,"182 Keelung Road Section 1, Xinyi District, 11070",amenity=bar,cafe,amenity=cafe,"cafe,bar"
+tw,1189,medium,BRT 靜宜大學（西行）站 BRT Pvovidence University (Westbound) Station,靜宜大學 Providence University ㄐㄧㄥˋㄧˊㄉㄚˋㄒㄩㄝˊ 静宜大学 jìngyídàxué,沙鹿區台灣大道七段 (靜宜大學門口),amenity=bus_station,university,amenity=university,university
+tw,1221,medium,公車捷運輔大站 Bus MRT Fu Jen University Sta.,捷運輔大站 捷運輔大站(1號出口) MRT Fu Jen University Sta.(Exit 1) ㄐㄧㄝˊㄩㄣˋㄈㄨˇㄉㄚˋㄓㄢˋ(1ㄏㄠˋㄔㄨㄎㄡˇ) 捷运辅大站(1号出口) jiéyùnfǔdàzhàn(1hàochūkǒu) 公車捷運輔大站 Bus MRT Fu Jen University Sta,"中正路510-1號B1, 新北市, Taipei 242",amenity=bus_station,university,amenity=university,university
+tw,1550,high,85°C Bakery Cafe,,"中山路一段373號, 花壇鄉, 503",amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1555,high,85度C,85°C Bakery Cafe,,amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1561,high,85度C,85°C Bakery Cafe,嘉義縣水上鄉中山路2段402號,amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1562,high,85度C,85°C Bakery Cafe,金門縣金城鎮民族路252號,amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1565,high,85度C Daily Cafe,85度C 85°C Bakery Cafe 85C ベーカリーカフェ,苗栗縣通霄鎮中山路223號,amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1567,high,85度C 頭份建國店,85度C 85°C Bakery Cafe,苗栗縣頭份市建國路66-2號,amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1573,high,Apple Museum Cafe,,"Alley 3, Lane 74, Wenzhou Street, Da’an District, Da’an District, Taipei City 106",amenity=cafe,museum,tourism=museum,"museum,cafe"
+tw,1577,medium,Cooler Bar,,"新湖一路398號, 台北市, 114",amenity=cafe,bar,amenity=bar,bar
+tw,1581,high,Empress Gallery Cafe,Empress Gallery,"瑞芳區柴寮路219號, 新北市, 224",amenity=cafe,gallery,tourism=gallery,"gallery,cafe"
+tw,1624,medium,VWI Coffee Bar,,"大園區, TAO 337",amenity=cafe,bar,amenity=bar,bar
+tw,1692,high,屏東南州店85度c,85度C 85°C Bakery Cafe,"三民路27號, 南州鄉, 926",amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+tw,1789,medium,聊療貓Coffee Bar,,"塗城路511號, 台中市, 412",amenity=cafe,bar,amenity=bar,bar
+tw,2776,medium,南紡夢時代威秀影城 | Vie Show Cinemas T.S. Dream Mall,台南 南紡夢時代 南紡夢時代 玩具反斗城-南紡夢時代,"東區中華東路一段366號5樓, 臺南市, 70155",amenity=cinema,mall,shop=mall,mall
+tw,2865,medium,環球購物中心國賓影城,環球購物中心 環球購物中心站 Global Mall ㄏㄨㄢˊㄑㄧㄡˊㄍㄡˋㄨˋㄓㄨㄥㄒㄧㄣㄓㄢˋ 环球购物中心站 huánqiúgòuwùzhōngxīnzhàn,"台灣900003屏東縣屏東市興樂里仁愛路90號, 屏東市, 900003",amenity=cinema,mall,shop=mall,mall
+tw,3235,medium,85度c觀音成功店,85度C 85C Bakery Cafe,"成功路一段583號, 桃園市, 328",amenity=coffee_shop,bakery,shop=bakery,"bakery,cafe"
+tw,3251,medium,Eden Garden 伊登園,,"三民路26巷12號, 新北市, 247",amenity=coffee_shop,garden,leisure=garden,garden
+tw,3253,medium,Flash Coffee（中山國中門市）,Flash Coffee Youbike 捷運中山國中站 捷運中山國中站 公車捷運中山國中站 中山國中 Zhongshan Junior High School 중산중학교 Tiong-san-kok-tiong zungˊ sanˊ guedˋ zungˊ Tiong-san Kok-tiong 中山国中 zhōng shān guó zhōng MRT Zhongshan Junior High School Sta. ㄐㄧㄝˊㄩㄣˋㄓㄨㄥㄕㄢㄍㄨㄛˊㄓㄨㄥㄓㄢˋ 捷运中山国中站 jiéyùnzhōngshānguózhōngzhàn 北捷中山國中站i郵箱 中山國中站,"中山區 Zhongshan District, 台北市, 104",amenity=coffee_shop,school,amenity=school,school
+tw,3319,medium,下公館85度c,85度C 85C Bakery Cafe,"21號 中豐路二段, 竹東鎮, 新竹縣 310",amenity=coffee_shop,bakery,shop=bakery,"bakery,cafe"
+tw,3523,high,"College of Medicine, National Taiwan University",,台北市,amenity=college,university,amenity=university,"university,college"
+tw,3524,high,College of Pharmacy,,"吳興街250號, 台北市, 110",amenity=college,pharmacy,amenity=pharmacy,"pharmacy,college"
+tw,3525,high,"College of Social Sciences, National Sun Yat-sen University",,"蓮海路70號, 高雄市, 804",amenity=college,university,amenity=university,"university,college"
+tw,3554,high,國立交通大學光電學院（台南校區）| College of Photonics National Chiao Tung University,,"歸仁區高發三路301號, 台南市, 71150",amenity=college,university,amenity=university,"university,college"
+tw,3761,medium,TAV Café 藝術村餐坊,TAV Cafe 藝術村餐坊,"北平東路7號, 中正區, 台北市 100",amenity=cultural_centre,cafe,amenity=cafe,cafe
+tw,3826,medium,台灣好基金會x鐵花村音樂聚落 ‧ 慢市集,鐵花村音樂聚落 Tiehua Bar,"新生路135巷26號, 台東市, 950",amenity=cultural_centre,bar,amenity=bar,bar
+tw,3839,medium,國家電影及視聽文化中心 Taiwan Film & Audiovisual Institute (Tfai),國家電影及視聽文化中心圖書館 TFAI Library 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute ㄍㄨㄛˊㄐㄧㄚㄉㄧㄢˋㄧㄥˇㄐㄧˊㄕˋㄊㄧㄥㄨㄣˊㄏㄨㄚˋㄓㄨㄥㄒㄧㄣ 国家电影及视听文化中心 guójiādiànyǐngjíshìtīngwénhuàzhōngxīn 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute,"台灣242030新北市新莊區中平路377巷17弄2號, 新北市, 242030",amenity=cultural_centre,library,amenity=library,library
+tw,3845,medium,坪林茶產業文化館,Pinglin Tea Cultural Museum,"坪林街 103, 新北市, 232",amenity=cultural_centre,museum,tourism=museum,museum
+tw,3860,medium,大里杙文化館,Daliyi Local Cultural Museum 大里文化館,"2台中市大里區新興路2號, 台中市, 412",amenity=cultural_centre,museum,tourism=museum,museum
+tw,3915,medium,桃園市土地公文化館,Taoyuan Tudigong Culture Museum,"三民路一段 100, 桃園市, 330",amenity=cultural_centre,museum,tourism=museum,museum
+tw,3920,medium,桃園文學館,Taoyuan Literature Museum,"忠孝街 11, 桃園市, 330",amenity=cultural_centre,museum,tourism=museum,museum
+tw,3969,medium,臺灣戲曲中心(文林德行西路口),臺灣戲曲中心 台灣戲曲中心 Taiwan Traditional Theatre Center ㄊㄞˊㄨㄢㄒㄧˋㄑㄩㄓㄨㄥㄒㄧㄣ 台湾戏曲中心 táiwānxìqūzhōngxīn Taiwan Traditional Theatre Center (WenLin Rd. & DeXing W. Rd. Intersection) ㄊㄞˊㄨㄢㄒㄧˋㄑㄩㄓㄨㄥㄒㄧㄣ(ㄨㄣˊㄌㄧㄣˊㄉㄜˊㄒㄧㄥˊㄒㄧㄌㄨˋㄎㄡˇ) 台湾戏曲中心(文林德行西路口) táiwānxìqūzhōngxīn(wénlíndéxíngxīlùkǒu) 台湾戯曲センター,"文林路751號, Taipei, Taipei 111",amenity=cultural_centre,theatre,amenity=theatre,theatre
+tw,4861,medium,Garden Villa,,"Lequn 2nd Rd, 199號8F, 台北市, 10491",amenity=events_venue,garden,leisure=garden,garden
+tw,4930,medium,台北市立圖書館總館 B2 演講廳,台北市立圖書館（總館） 臺北市立圖書館(總館) Taipei Public library ㄊㄞˊㄅㄟˇㄕˋㄌㄧˋㄊㄨˊㄕㄨㄍㄨㄢˇ(ㄗㄨㄥˇㄍㄨㄢˇ) 台北市立图书馆(总馆) táiběishìlìtúshūguǎn(zǒngguǎn) 台北市立圖書館總館 Taipei Main Library 臺北市立圖書館總館,"建國南路二段125號, 台北市, 106",amenity=events_venue,library,amenity=library,library
+tw,4933,medium,台北萬豪酒店宴會廳 Taipei Marriott Hotel Ballroom,Taipei Marriott Hotel INGE'S Bar & Grill 台北萬豪酒店 台北萬豪酒店 台北萬豪酒店 Maitrix Phoenix 藝術會館 台北萬豪酒店宴會廳 台北萬豪酒店 西華匯 Marriott,"No. 199 Lequn 2nd Road (Intersection With Jinye 4th Road), ZhongShan District, Taipei City, Taiwan 10462",amenity=events_venue,hotel,tourism=hotel,"hotel,bar"
+tw,5620,medium,臺中市消防局車籠埔分隊,"Chelungpu Branch,Third Emergency and Rescue Corps,Fire Bureau,Taichung City Government","光興路1463巷33弄 67, 台中市, 411",amenity=fire_station,government,office=government,government
+tw,5835,medium,麗寶 Outlet Mall 3F美食街(D Zone),,"后里區, 台中市 421",amenity=food_court,mall,shop=mall,mall
+tw,6141,medium,Loving Care Maternal & Childcare Center,,Xianxhaung birth center address:    台北縣新莊市建中街72-1號,amenity=healthcare,childcare,amenity=childcare,childcare
+tw,6162,medium,凱旋醫院百合園區 Kai-Suan Psychiatric Hospital,,,amenity=healthcare,hospital,amenity=hospital,hospital
+tw,6228,medium,屏東縣霧台鄉衛生所,霧台鄉衛生所 Wutai Township Clinic,"神山巷70號, 霧臺鄉, 屏東縣 902",amenity=healthcare,clinic,amenity=clinic,clinic
+tw,6612,medium,財團法人天主教湖口仁慈醫院,仁慈醫院 天主教仁慈醫院 仁慈醫院失智科 仁慈醫院-ATM,新竹縣湖口鄉忠孝路29號,amenity=hospital,atm,amenity=atm,atm
+tw,7001,medium,嘉義市世賢圖書館,世賢圖書館 Dr. Kuo Sie-Hien Memorial Museum ㄕˋㄒㄧㄢˊㄊㄨˊㄕㄨㄍㄨㄢˇ 世贤图书馆 shìxiántúshūguǎn,"世賢路一段685號, 嘉義市",amenity=library,museum,tourism=museum,museum
+tw,7159,medium,臺北市政府Fastbook全自動借書站,台北市政府商業處 臺北市政府研究發展考核委員會 台北市政府都委會 台北市政府 北區會議室 Fastbook 臺北市政府 Taipei City Government ताइपे सिटी हॉल 台北市政府 Tâi-pak-tshī-tsìng-hú Tâi-pak-chhī-chèng-hú 台北市政府消費諮詢及法律扶助報到櫃台 臺北市政府員工子女托嬰中心 府宴餐廳-台北市政府宴會廳,"台灣110台北市信義區市府路1號台北市政府, 台北市, 110",amenity=library,government,office=government,government
+tw,7343,medium,宜蘭東門觀光夜市 Yilan East Gate Night Market,宜蘭東門觀光夜市 Yilan Dongmen Night Market いーらん東門観光夜市 東門觀光夜市,"聖後街11-2號, 宜蘭市, 260",amenity=marketplace,gate,unknown=gate,gate
+tw,7475,medium,花園夜市 Garden Night Market,花園夜市 Tainan Flowers Night Market 台南花園夜市 花園夜市.泰Q椒麻雞,"No. 533號, Section 3, Hai'an Rd, 台南市, 704026",amenity=marketplace,garden,leisure=garden,garden
+tw,7567,medium,Café Fresh,Cafe Fresh,"金山南路二段7號, 台北市, Taiwan",amenity=nightclub,cafe,amenity=cafe,cafe
+tw,7569,medium,Cherry Show Pub,,"林森北路131號, 台北市, 104",amenity=nightclub,pub,amenity=pub,pub
+tw,7585,medium,Foreigners bar in Kaohsiung,,"永泰路92號, 高雄市, 802",amenity=nightclub,bar,amenity=bar,bar
+tw,7593,medium,JAR BAR,,"台灣800高雄市新興區南台路80號, 高雄市, 800",amenity=nightclub,bar,amenity=bar,bar
+tw,7614,medium,RT BAR,,"美村路一段300號, 台中市, 403",amenity=nightclub,bar,amenity=bar,bar
+tw,8002,medium,中崙高中地下停車場,中崙高中停車場 Zhonglun High School Car Park ㄓㄨㄥㄌㄨㄣˊㄍㄠㄓㄨㄥㄊㄧㄥˊㄔㄜㄔㄤˇ 中仑高中停车场 zhōnglúngāozhōngtíngchēchǎng,"八德路四段101號, 台北市, 105",amenity=parking,school,amenity=school,school
+tw,8076,medium,圓山大飯店,Grand Hotel Taipei 円山大飯店 えんざん だいはんてん 원산대반점 Grand Otel Yuánshān Dàfàndiàn,"台灣104027台北市中山區中山北路四段1巷1號圓山大飯店停車場, 台北市, 104027",amenity=parking,hotel,tourism=hotel,hotel
+tw,8082,medium,士林文昌國小停車場i郵箱,文昌國小 Wenchang Elementary School Bûn-chhiong-kok-sió Bûn-tshiong-kok-sió 文昌國小附幼,"文林路615巷20號, 台北市, 111",amenity=parking,school,amenity=school,school
+tw,8119,medium,成功國中汽車停車場,成功國中 Chongkong Junior High School Sêng-kong Kok-tiong Sîng-kong-kok-tiong 成功國中212,"至善路157號, 台中市, 412",amenity=parking,school,amenity=school,school
+tw,8121,medium,成淵高中地下停車場,成淵高中 ChengYuan High School ㄔㄥˊㄩㄢㄍㄠㄓㄨㄥ 成渊高中 chéngyuāngāozhōng,"承德路二段235號, 台北市, 103",amenity=parking,school,amenity=school,school
+tw,8131,medium,新北市客家文化園區小客車停車場,新北市客家文化園區 臺北縣客家文化園區 Hakka Museum New Taipei City Government Sin-pak-chhī Kheh-ka Bûn-hòa Hn̂g-khu Sin-pak-tshī Kheh-ka Bûn-huà Hn̂g-khu,"三峽區龍恩里31鄰隆恩街239號, 新北市, 23741",amenity=parking,government,office=government,"government,museum"
+tw,8136,medium,新竹國泰綜合醫院停車場,新竹國泰綜合醫院 Hsinchu Cathay General Hospital,"中華路二段678號, 新竹市, 300",amenity=parking,hospital,amenity=hospital,hospital
+tw,8167,medium,桃園市立游泳池停車場,桃園市立游泳池 Taoyuan City Swimming Pool Thô-hn̂g Chhī-li̍p Iû-éng-tî Thô-hn̂g Tshī-li̍p Iû-íng-tî ㄊㄠˊㄩㄢˊㄕˋㄌㄧˋㄧㄡˊㄩㄥˇㄔˊ 桃园市立游泳池 táoyuánshìlìyóuyǒngchí,"桃園市區中平路 34 號, 桃園市, 330",amenity=parking,swimming_pool,leisure=swimming_pool,swimming_pool
+tw,8198,medium,清華會館無障礙停車位,清華會館 Tsing Hua Guest House 1,,amenity=parking,guest_house,tourism=guest_house,guest_house
+tw,8241,medium,萬興國小地下停車場,地下停車場 萬興國小 WangXin Elementary School ㄨㄢˋㄒㄧㄥˋㄍㄨㄛˊㄒㄧㄠˇ 万兴国小 wànxìngguóxiǎo,"台灣116台北市文山區秀明路二段116號, 台北市, 116",amenity=parking,school,amenity=school,school
+tw,8259,medium,長安國小地下停車場,長安國小停車場 Changan School Car Park,"No. 12-6, JíLín Rd, Jhongshan District, Jhongshan District, Taipei City 104",amenity=parking,school,amenity=school,school
+tw,8581,medium,Gate A4,Gate A2 Gate A1 Gate A3,"航站南路9號, 桃園縣, 33758",amenity=place_of_worship,gate,unknown=gate,gate
+tw,9102,high,臺中市政府警察局刑事警察大隊,台中市政府警察局刑事警察大隊 Taichung City Government Police Department,"文心路二段588號, 台中市, 407",amenity=police,government,office=government,"government,police"
+tw,9548,medium,B.O.Bar 波吧,,"金山北一街83號, 新竹市, 300",amenity=pub,bar,amenity=bar,bar
+tw,9561,medium,Hop In 精釀啤酒小舗,Hop In Hop In Craft Beer Bar,"廣安街 11, 桃園市",amenity=pub,bar,amenity=bar,bar
+tw,9570,medium,PJ's Cafe,,"大業路 25, 臺中市, 40848",amenity=pub,cafe,amenity=cafe,cafe
+tw,9611,high,西部牛仔餐廳酒吧,西部牛仔 Western Cowboys Restaurant and Pub,"四維二路 335, 高雄市, 802",amenity=pub,restaurant,amenity=restaurant,"restaurant,pub"
+tw,9621,medium,Ecoco智慧回收機 Global Mall 環球新北中和站,,"員富里, 新北市 235",amenity=recycling,mall,shop=mall,mall
+tw,9959,medium,築空間,Arki Gallery,"重慶南路一段 2, 臺北市, 10044",amenity=restaurant,gallery,tourism=gallery,gallery
+tw,10119,high,國立高雄師範大學附屬高級中學,Affiliated Senior High School of National Kaohsiung Normal University 國立高雄師範大學,"和平一路116號, 高雄市, 802",amenity=school,university,amenity=university,"university,school"
+tw,10352,medium,Cloud Gate 2,,"中正路一段6巷36號, 新北市, 251",amenity=theatre,gate,unknown=gate,gate
+tw,10443,medium,真劇場 Authentic Playground,,"羅斯福路二段2號, Zhongzheng District, TPE 100",amenity=theatre,playground,leisure=playground,playground
+tw,10716,medium,國立臺灣大學正門 NTU Front Gate,,"大安區羅斯福路四段1號, Taipei, 臺北市 10617",amenity=university,gate,unknown=gate,gate
+tw,11238,medium,台灣世新大學啦啦隊(Taiwan Shih Hsin University Cheerleading Team),世新大學新聞樓 J103 世新大學麥金塔教室 世新大學 Shih Hsin University Sè-sin Tāi-ha̍k ㄕˋㄒㄧㄣㄉㄚˋㄒㄩㄝˊ 世新大学 shìxīndàxué 世新大學i郵箱 世新大學知識經濟發展研究院,"台灣116002台北市文山區木柵路一段17巷1號, 台北市, 116002",club=sport,university,amenity=university,university
+tw,11288,medium,新北市頭前國中羽球隊,頭前國中 Touqian Junior High School ㄊㄡˊㄑㄧㄢˊㄍㄨㄛˊㄓㄨㄥ 头前国中 tóuqiánguózhōng 頭前國中幼兒園 頭前國中圖書館,"台灣242新北市新莊區中原路2號, 新北市, 242",club=sport,school,amenity=school,school
+tw,11310,medium,楊明國中角力隊,楊明國中 Yang-Ming Junior High School Iûⁿ-bêng Kok-tiong Iûnn-bîng Kok-tiong ㄧㄤˊㄇㄧㄥˊㄍㄨㄛˊㄓㄨㄥ 杨明国中 yángmíngguózhōng,"新農街337號, 桃園市, 326",club=sport,school,amenity=school,school
+tw,11326,medium,滙川擊劍學校 Unity Fencing School,,"復興南路二段157號, 台北市, 106",club=sport,school,amenity=school,school
+tw,11336,medium,神岡高工柔道角力隊,神岡高工 Taichung Municipal Shen Gang Industrial High School,"中山路627號, 台中市, 429003",club=sport,school,amenity=school,school
+tw,11465,medium,埔里酒廠,Puli Winery,"中山路三段 219, 南投縣, 台灣省 545",craft=distillery,winery,craft=winery,winery
+tw,11466,medium,埔里酒廠 Puli Brewery,Puli Brewery,"埔里鎮中山路三段213號, 南投縣, Nantou County 545",craft=distillery,brewery,craft=brewery,brewery
+tw,11499,medium,大湖酒莊 DaHu Winland Resort,大湖酒莊i郵箱 大湖酒莊 苗栗縣農會大湖酒莊蠶絲門市部,"大湖鄉富興村八寮灣2-4號, 苗栗縣, Miaoli County 364",craft=winery,resort,leisure=resort,resort
+tw,11551,medium,Come-in Physical Therapy Clinic,,"民治路16號, 高雄市, 844",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11624,medium,夢飛翔物理治療所 Dreams Physiotherapy Clinic,夢飛翔物理治療所,"2F, No. 94, Section 1, Roosevelt Rd, Zhongzheng District, Taipei City 100",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11708,medium,晨耀物理治療所 Glory Physiotherapy Clinic｜士林物理治療｜徒手治療｜術後復健｜震波治療｜運動訓練 | 醫療級皮拉提斯 | Physical Therapy,,"中山北路五段718號, 台北市, 111",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11723,medium,樂橙物理治療所,Le Cheng Physiotherapy Clinic Lèchéng wùlǐ zhìliáosuǒ,"1-1 Tianmu West Road Lane 22, Shihlin District, 11157",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11803,medium,艾克索物理治療所ACESO Physiotherapy Clinic,,"建國三路447號, 高雄市, 807",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11831,medium,阿舟物理治療所 Jhou Physiotherapy Clinic｜徒手治療｜動作控制訓練｜內臟鬆動｜運動傷害｜肩頸痠痛｜腰痛治療｜台北推薦物理治療,阿舟物理治療所,"台灣100台北市中正區桃源街1號, 台北市, 100",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+tw,11877,medium,東山休息站 Dongshan Rest Area,,"枋子林74之6號, 東山區, 台南市 733",highway=services,rest_area,highway=rest_area,rest_area
+tw,11889,medium,關廟服務區 Guanmiao Rest Area,,"楠坑里6鄰楠坑12之1號, 台南市, 臺南市 719",highway=services,rest_area,highway=rest_area,rest_area
+tw,12696,high,Baseline Dance School,,"德安路67號, 嘉義市, 600",leisure=dance,school,amenity=school,"school,dance"
+tw,13269,medium,Monarch Skyline Hotel Fitness Center,,"Monarch Skyline Hotel, Lujhu Township, Taiwan 338",leisure=fitness_centre,hotel,tourism=hotel,hotel
+tw,13399,medium,國立臺灣師範大學公館校區健身中心 Fitness Center,師範大學公館校區 National Taiwan Normal University Gongguan Campus ㄕㄈㄢˋㄉㄚˋㄒㄩㄝˊㄍㄨㄥㄍㄨㄢˇㄒㄧㄠˋㄑㄩ 师范大学公馆校区 shīfàndàxuégōngguǎnxiàoqū 國立台灣師範大學 台灣師範大學公館校區,"汀州路四段88號, 台北市, 116",leisure=fitness_centre,university,amenity=university,university
+tw,13561,medium,文園,Wen Yuan Food Court,,leisure=garden,food_court,amenity=food_court,food_court
+tw,13898,medium,Meiti Riverside Playground,,"Zhongshan District, Taipei City 104",leisure=park,playground,leisure=playground,playground
+tw,14124,medium,臺北市電影主題公園,臺北電影主題公園 Taipei Cinema Park Taipei Movie Park,"康定路19號, Taipei, 10843",leisure=park,cinema,amenity=cinema,cinema
+tw,14316,medium,附設幼稚園戶外場所,附設幼稚園 Affiliated Kindergarten Outdoor of Affiliated Kindergarten,,leisure=playground,kindergarten,amenity=kindergarten,kindergarten
+tw,14351,medium,South Garden Hotels and Resorts,,"樹籽路8號, 桃園市, 320010",leisure=resort,garden,leisure=garden,garden
+tw,14352,medium,Sunset Private Beach Area,,"鼓山區, Kaohsiung 804",leisure=resort,beach,natural=beach,beach
+tw,14406,high,國蘭花園溫泉會館 Garden Hot Spring Resort,,"六龜區寶來里寶來2巷26-30號, 高雄市, 844",leisure=resort,garden,leisure=garden,"garden,resort"
+tw,14414,high,墾丁悠活麗緻渡假村,YOHO BEACH RESORT,"萬里路27號 之8, 恆春鎮, 屏東縣 946",leisure=resort,beach_resort,leisure=beach_resort,"beach_resort,resort,beach"
+tw,14416,high,墾丁福華渡假飯店 Howard Beach Resort Kenting,,"恆春鎮墾丁路2號, Hengchun, Pingtung 946",leisure=resort,beach_resort,leisure=beach_resort,"beach_resort,resort,beach"
+tw,14434,high,寞內花園山莊 Monet Garden Resort,寞內花園山莊 Monet Garden Resort,"南投縣仁愛鄉大同村仁和路219-1號, Ren-ai Township, 546",leisure=resort,garden,leisure=garden,"garden,resort"
+tw,14541,medium,福灣 Villa & Cafe,,,leisure=resort,cafe,amenity=cafe,cafe
+tw,14642,medium,National Taiwan University Sports Center,,台北市,leisure=sports_centre,university,amenity=university,university
+tw,14649,medium,Swimming Pool,,,leisure=sports_centre,swimming_pool,leisure=swimming_pool,swimming_pool
+tw,14666,medium,中正技擊館 Chung Cheng Martial Arts Stadium,,"苓雅區中正一路96號, Kaohsiung, 臺灣 802",leisure=sports_centre,stadium,leisure=stadium,stadium
+tw,14711,medium,大安運動中心壁球室 Taipei Da-an Sports Center Squash Room,大安運動中心游泳池 Daan Sports Center Swimming Pool 臺北市大安運動中心 Taipei DaAn Sports Center 大安運動中心i郵箱 大安運動中心 Taipei Daan Sports Center ㄉㄚˋㄢㄩㄣˋㄉㄨㄥˋㄓㄨㄥㄒㄧㄣ 大安运动中心 dàānyùndòngzhōngxīn 台北市大安運動中心壁球室 舊經營者-臺北市大安運動中心 臺北市大安運動中心 穿揚射藝-大安運動中心射箭場,"辛亥路三段55號臺北市大安運動中心, 台北市, 106",leisure=sports_centre,swimming_pool,leisure=swimming_pool,swimming_pool
+tw,14907,medium,National Ilan University Gymnasium,,"神農路一段1號, 宜蘭市, 260",leisure=sports_hall,university,amenity=university,university
+tw,14988,medium,國立臺北教育大學體育館 Ntue Stadium,,"和平東路二段134號, 大安區, 台北 106",leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15023,medium,屏東縣立體育場 Pingtung Stadium,,"台灣900屏東縣屏東市溝美里勝利路9號, 屏東市, 900",leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15047,medium,新竹市立體育館,新竹市體育館 Hsinchu Municipal Stadium 新竹市立スタジアム 新竹市立體育場,"東區公園路295號；No. 295 Gongyuan Road, East District, Hsinchu City, 300",leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15062,medium,板樹體育館,Banshu Sports Center ㄅㄢˇㄕㄨˋㄊㄧˇㄩˋㄍㄨㄢˇ 板树体育馆 bǎnshùtǐyùguǎn Banshu stadium,"溪城路 90, 新北市, 220",leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15085,medium,清華大學新體育館 NTHU Stadium,,,leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15191,medium,鳳山羽球館,Fengshan Badminton Stadium,,leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15192,medium,鳳山體育館 Fongshan Stadium,,"體育路65號, 鳳山區, 高雄市 830",leisure=sports_hall,stadium,leisure=stadium,stadium
+tw,15287,medium,Sheraton Hotel Pool,,"忠孝東路一段12號, 台北市",leisure=swimming_pool,hotel,tourism=hotel,hotel
+tw,15485,medium,漾拾俱樂部_七堵國小游泳池,七堵國小 Chi-du Elementary School,"明德一路184號, 基隆市, 206",leisure=swimming_pool,school,amenity=school,school
+tw,15572,medium,BARAK water resort 新竹滑水場,,"鳳岡路五段155巷65弄32號, 竹北市, 302",leisure=water_park,resort,leisure=resort,resort
+tw,15692,medium,fine Entertainment 凡音文化有限公司,凡音文化 Fine Entertainment 凡音文化 fine Entertainment,"仁愛路四段33號12號 樓之3, 大安區, 106",office=company,entertainment,leisure=entertainment,entertainment
+tw,15972,medium,A2 HEALTHCARE TAIWAN CORPORATION,,"基隆路2段172-1號7樓, 大安區, 106",office=consulting,healthcare,amenity=healthcare,healthcare
+tw,16062,medium,Apartment Ikea Style Taipei,,,office=coworking,apartment,tourism=apartment,apartment
+tw,16067,medium,C.C.Work - Terminal C,,"中山區, 10482",office=coworking,terminal,aeroway=terminal,terminal
+tw,17380,medium,臺銀人壽,Bank of Taiwan,"民權路 95, 台中市, 403",office=insurance,bank,amenity=bank,bank
+tw,17846,medium,奈思語言治療所 Nice Speech Clinic 語言發展 | 構音矯正 | 學習困難 | 自閉症 | 成人,,"中山北路五段685號, 台北市, 111",office=therapist,clinic,amenity=clinic,clinic
+tw,17994,medium,BRT 弘光科技大學（西行）站 BRT Hung Kuang University (Westbound) Station,,,public_transport=station,university,amenity=university,university
+tw,17995,medium,BRT 榮總／東海大學（西行）站 BRT Taichung Veterans General Hospital / Tunghai University (Westbound) Station,,"西屯區, 臺中市, 407",public_transport=station,university,amenity=university,"university,hospital"
+tw,17996,medium,BRT 靜宜大學（東行）站 BRT Pvovidence University (Eastbound) Station,,"沙鹿區台灣大道七段 (靜宜大學門口), Taichung, 433",public_transport=station,university,amenity=university,university
+tw,18009,medium,MRT Zhongshan Elementary School Station,,"民權東路1段71號B1, 中山區, 臺北市 104",public_transport=station,school,amenity=school,school
+tw,18013,medium,Skytrain 第一航廈,第一航廈 Terminal 1,"Taiwan Taoyuan International Airport T1, Taoyuan, 848",public_transport=station,terminal,aeroway=terminal,terminal
+tw,18034,medium,公車捷運動物園站 MRT Taipei Zoo Sta. Bus Stop,捷運動物園站 MRT Taipei Zoo Sta. ㄐㄧㄝˊㄩㄣˋㄉㄨㄥˋㄨˋㄩㄢˊㄓㄢˋ 捷运动物园站 jiéyùndòngwùyuánzhàn,"文山區新光路2段32號, Taipei, 台北市 116",public_transport=station,zoo,tourism=zoo,zoo
+tw,18042,medium,公車捷運萬隆站 MRT Wanlong Bus Station,,"台北市, 116",public_transport=station,bus_station,amenity=bus_station,bus_station
+tw,18066,medium,安坑輕軌 (K02) 玫瑰中國城 站,玫瑰中國城 Rose China Town moiˇ gui zungˊ guedˋ sangˇ Mûi-kùi Tiong-kok-siâⁿ Muî-kuì Tiong-kok-siânn 玫瑰中国城 Méiguī Zhōngguóchéng 輕軌玫瑰中國城站 LRT Xinhe Elementary School Sta. ㄑㄧㄥㄍㄨㄟˇㄇㄟˊㄍㄨㄟㄓㄨㄥㄍㄨㄛˊㄔㄥˊㄓㄢˋ 轻轨玫瑰中国城站 qīngguǐméiguīzhōngguóchéngzhàn 安坑輕軌 Ankeng Light Rail 安坑軽軌 Àm-khiⁿ Khin-thih 暗坑輕鐵 Àm-khinn Khin-thih Đường sắt nhẹ An Khanh,"新店區, 23156",public_transport=station,school,amenity=school,school
+tw,18070,medium,安坑輕軌 (K08) 新和國小站,新和國小 Xinhe Elementary School xinˊ foˇ guedˋ seuˋ Sin-hô Kok-sió 新和国小 Xīnhé guóxiǎo,"新店區, 新北市 231",public_transport=station,school,amenity=school,school
+tw,18081,medium,捷運三民高中站 MRT Sanmin Senior High School Station,三民高中 Sanmin Senior High School 三民高中 Sanmin Senior High School samˊ minˇ goˊ zungˊ Sam-bîn-ko-tiong Sam-bîn Ko-tiong sān mín gāo zhōng,"蘆洲區三民路105號B1, 蘆洲市, 新北市 247",public_transport=station,school,amenity=school,school
+tw,18087,medium,捷運亞東醫院站(2號出口),亞東醫院 Far Eastern Hospital aˋ dungˊ iˊ ien A-tang Pīⁿ-īⁿ 亞東病院 A-tang Pīnn-īnn 亚东医院 yà dōng yī yuàn MRT Far Eastern Hospital Sta.(Exit.2) ㄐㄧㄝˊㄩㄣˋㄧㄚˋㄉㄨㄥㄧㄩㄢˋㄓㄢˋ(2ㄏㄠˋㄔㄨㄎㄡˇ) 捷运亚东医院站(2号出口) jiéyùnyàdōngyīyuànzhàn(2hàochūkǒu) Far Eastern Memorial Hospital ㄧㄚˋㄉㄨㄥㄧㄩㄢˋ yàdōngyīyuàn 台灣吉野家-亞東醫院店 亞東醫院地下停車場,"南雅南路二段21號, 新北市, 220",public_transport=station,hospital,amenity=hospital,hospital
+tw,18091,medium,捷運前鎮高中站Cianjhen Senior High School Station,捷運前鎮高中站(五甲) (R5) 前鎮高中 Cianjhen Senior High School qienˇ ziinˋ goˊ zungˊ Chiân-tìn Ko-tiong Tsiân-tìn Ko-tiong 前镇高中 qián zhèn gāo zhōng,"高雄市前鎮區中山四路、鎮中路口, 高雄市, 高雄市 806",public_transport=station,school,amenity=school,school
+tw,18106,medium,捷運四維國小站 MRT Sihwei Elementary School Station,捷運四維國小站 四維國小 Sihwei Elementary School ngi fun puˊ 四維国小 Jī-hūn-po͘ 二份埔 Jī-hūn-poo 四维国小 sì wéi guó xiǎo TMRT Sihwei Elementary School Sta. ㄐㄧㄝˊㄩㄣˋㄙˋㄨㄟˊㄍㄨㄛˊㄒㄧㄠˇㄓㄢˋ 捷运四维国小站 jiéyùnsìwéiguóxiǎozhàn 中捷四維國小站i郵箱 四維國小站,"文心路四段898號, 台中市, 406",public_transport=station,school,amenity=school,school
+tw,18117,medium,捷運徐匯中學站 MRT Saint Ignatius High School Station,天主教私立徐匯中學 St.Ignatius High School 捷運徐匯中學站 徐匯中學 St. Ignatius High School qiˇ fi zungˊ hog Chhî-hōe-tiong-ha̍k Tshî-huē Tiong-ha̍k 徐汇中学 xú huì zhōng xué 捷運徐匯中學站(1號出口) MRT St.Ignatius High School Sta. (Exit 1) ㄐㄧㄝˊㄩㄣˋㄒㄩˊㄏㄨㄟˋㄓㄨㄥㄒㄩㄝˊㄓㄢˋ(1ㄏㄠˋㄔㄨㄎㄡˇ) 捷运徐汇中学站(1号出口) jiéyùnxúhuìzhōngxuézhàn(1hàochūkǒu) Saint Ignatius High School 徐匯中學糾察隊,"No. 3, Zhongshan 1st Rd, 新北市, 247",public_transport=station,school,amenity=school,school
+tw,18143,medium,捷運油廠國小站 KMRT Oil Refinery Elementary School Station (R18),油廠國小 Oil Refinery Elementary School iuˇ congˋ guedˋ seuˋ Iû-chhiúⁿ Kok-sió Iû-tshiúnn Kok-sió 油厂国小 yóu chǎng guó xiǎo 捷運油廠國小(4號出口) Oil Refinery Elem. Schl.(Exit 4) 捷运油厂国小(4号出口) 捷運油廠國小站Oil Refinery Elementary School Station,"高雄市楠梓區左楠路6號, 高雄市, 811",public_transport=station,school,amenity=school,school
+tw,18150,medium,捷運臺大醫院站 MRT National Taiwan University Hospital Station,台大醫院站 捷運臺大醫院站MRT NTU Hospital Sta.,"中正區公園路52號B1, 台北市, 臺灣 10048",public_transport=station,university,amenity=university,"university,hospital"
+tw,18178,medium,桃園機場捷運 A14a 機場旅館 | Taoyuan Airport MRT (A14a) Airport Hotel,,"桃園縣大園鄉航站南路1之1號, Taoyuan City, 330",public_transport=station,hotel,tourism=hotel,hotel
+tw,18184,medium,桃園機場捷運 A7 體育大學 | Taoyuan Airport MRT (A7) National Taiwan Sport University Station,體育大學 National Taiwan Sport University tiˋ iugˋ tai hog 体育大学 Thé-io̍k Tāi-ha̍k tǐ yù dà xué 捷運體育大學站(A7) MRT National Taiwan Sport University Station (A7) Chia̍t-ūn Thé-io̍k Tāi-ha̍k-chām(A7) Tsia̍t-ūn Thé-io̍k Tāi-ha̍k-tsām((A7)) ㄐㄧㄝˊㄩㄣˋㄊㄧˇㄩˋㄉㄚˋㄒㄩㄝˊㄓㄢˋ(A7) 捷运体育大学站(A7) jiéyùntǐyùdàxuézhàn(A7) 體育大學站 桃園機場捷運 A7 體育大學   Taoyuan Airport MRT (A7) National Taiwan Sport University Station,"文化一路688號, Taoyuan City, 桃園市 333",public_transport=station,university,amenity=university,university
+tw,18185,medium,桃園機場捷運 A8 長庚醫院站,長庚醫院 Chang Gung Memorial Hospital 林口長庚紀念醫院 Q30297120 zh:長庚醫療財團法人林口長庚紀念醫院 congˇ gangˊ iˊ ien 長庚病院 Tiông-keⁿ Pēⁿ-īⁿ Tiông-kenn Pēnn-īnn 长庚医院 zhǎng gēng yī yuàn 捷運長庚醫院站(A8) MRT Chang Gung Memorial Hospital Station (A8) Chia̍t-ūn Tńg-keng Pēⁿ-īⁿ-chām(A8) Tsia̍t-ūn Tńg-king Pēnn-īnn-tsām(A8) ㄐㄧㄝˊㄩㄣˋㄓㄤˇㄍㄥㄧㄩㄢˋㄓㄢˋ(A8) 捷运长庚医院站(A8) jiéyùnzhǎnggēngyīyuànzhàn(A8) 桃園機場捷運 長庚醫院站,"台灣110204台北市信義區市府路1號臺北市政府, 台北市, 110204",public_transport=station,hospital,amenity=hospital,hospital
+tw,18197,medium,淡海輕軌 台北海洋大學站 (V28),臺北海洋大學 Taipei University of Marine Technology toiˇ bedˋ hoiˋ iongˇ tai hog Tâi-pak Hái-iûⁿ Tāi-ha̍k Tâi-pak Hái-iûnn Tāi-ha̍k 台北海洋大学 tái běi hǎi yáng dà xué 淡海輕軌台北海洋大學站,"濱海路三段與新民街一段交叉路口, Danshui, Taipei 251",public_transport=station,university,amenity=university,university
+tw,18247,medium,輕軌夢時代站 Dream Mall Station (C5),公車輕軌夢時代站 夢時代 Dream Mall mung siiˇ toi 夢時代 (ドリームモール) Bāng-sî-tāi 梦时代 mèng shí dài 夢時代站,"Kaohsiung, Kaohsiung 806",public_transport=station,mall,shop=mall,mall
+tw,18253,medium,高鐵台南站｜客運轉運站 THSR Tainan｜ Bus Station,,"歸仁大道100號, Tainan, Tainan 711",public_transport=station,bus_station,amenity=bus_station,bus_station
+tw,18328,medium,台灣高鐵新竹站 THSR Hsinchu Station,高鐵新竹站 台灣好行高鐵新竹站 HSR Hsinchu Station Bus Station 臺灣高鐵新竹站,"高鐵七路6號, 竹北市, 302",railway=station,bus_station,amenity=bus_station,bus_station
+tw,18532,medium,輕軌臺鐵美術館站,臺鐵美術館車站 臺鐵美術館 TRA Museum of Fine Arts Station toiˇ tiedˋ miˊ sud gonˋ Tâi-thih Bí-su̍t-koán Tâi-thih Bí-su̍t-kuán 台铁美术馆 tái tiě měi shù guǎn 台鐵美術館車站 TRA Kaohsiung Museum of Fine Arts Sta. ㄊㄞˊㄊㄧㄝˇㄇㄟˇㄕㄨˋㄍㄨㄢˇㄔㄜㄓㄢˋ 台铁美术馆车站 táitiěměishùguǎnchēzhàn,"翠華路246號B1, 鼓山區, 高雄市 80456",railway=station,museum,tourism=museum,museum
+tw,18849,medium,Audi 台中 terminal 旗艦館,Audi,"西屯區五權西路二段589號, Taichung, 台中市 408",shop=car,terminal,aeroway=terminal,terminal
+tw,19779,medium,Gap麗寶Outlet Mall,,"福容路201號, 台中市, 421",shop=clothes,mall,shop=mall,mall
+tw,19821,medium,MANGO(美麗華百樂園),美麗華百樂園小智創意捏塑 美麗華百樂園 Miramar Entertainment Park,"敬業三路 20, 臺北市, 10466",shop=clothes,entertainment,leisure=entertainment,entertainment
+tw,19852,medium,Poly Lulu 中大尺碼 高雄義享時尚廣場門市,義享時尚廣場 E SKY MALL 義享時尚廣場SKECHERS 義享時尚廣場 Hario 義享時尚廣場品牌旗艦店 LOEWE 義享時尚廣場 a la sha 義享時尚廣場 喬山健康科技高雄義享時尚廣場 Levi's 義享時尚廣場店 Loewe DouChanglee - 高雄義享時尚廣場 3F Osim 義享時尚廣場店 星野肉肉鍋mini-高雄義享時尚廣場店,"No. 115號, Dashun 1st Rd, Kaohsiung, KHH 804",shop=clothes,mall,shop=mall,mall
+tw,19880,medium,三花Sun Flower 台茂購物中心 襪 襪子 四角褲 男內衣,台茂購物中心 台茂購物中心 Tai Mall mothercare（台茂購物中心） 手信坊 (TaiMall) Tai Mall Shopping Center Tâi-bāu Kò͘-bu̍t Tiong-sim Tâi-bāu Kòo-bu̍t Tiong-sim ㄊㄞˊㄇㄠˋㄍㄡˋㄨˋㄓㄨㄥㄒㄧㄣ 台茂购物中心 táimàogòuwùzhōngxīn TaiMall Tai Mall 台茂購物中心貴賓室(Vip ),"桃園市蘆竹區南崁路一段112號4樓, 蘆竹區, 33859",shop=clothes,mall,shop=mall,mall
+tw,20282,medium,familyMart恆春轉運站熊貓店,恆春轉運站 恆春轉運站旅遊服務中心 Hengchun Bus Station Hêng-chhun Choán-ūn-chām Hîng-tshun Tsuán-ūn-tsām 屏東客運恆春轉運站,"中正路30號, 恆春鎮, 屏東縣 946",shop=convenience,bus_station,amenity=bus_station,bus_station
+tw,20350,medium,Aesop Hanshin Kaohsiung (Aesop 漢神百貨),麥當勞 McDonald’s 漢神百貨店 Gucci(漢神百貨店) 公車漢神百貨站 路易威登高雄漢神百貨 漢神百貨 Hanshin Department Store Converse 漢神百貨店 Cartier(漢神百貨店) Cartier 漢神百貨 Hanshin Department Store 喬山健康科技高雄漢神百貨 Triumph Hanshin Department Store Gucci Hanshin Skechers漢神百貨 Lady精品內衣-漢神百貨5樓 La Prairie 高雄漢神百貨 御奉Emperor Love 茶葉 伴手禮｜高雄漢神百貨B3 高雄漢神百貨-平島壽司,"266-1 Chenggong 1st Road 2樓-3樓 Hanshin Luxury, 801",shop=cosmetics,department_store,shop=department_store,department_store
+tw,20369,medium,de第一化粧品－中壢SOGO門市｜自然簡單無負擔/專業肌膚保養/保養品原料專家/DIY手作首選,誠品中壢SOGO店 Eslite Bookstore UCC Café Mercado中壢SOGO店 中壢SOGO 6樓哺乳室 金色三麥 （Sogo店） 金色三麥 Le Blé D'or 中壢SOGO店 胡同燒肉丼 Hudong - 中壢sogo店 UCC Cafe Mercado Outdoor中壢SOGO五樓 金色三麥 中壢Sogo店 中壢SOGO 花月嵐拉麵-中壢sogo店 Pou Dou Dou中壢SOGO店 BOSE 中壢sogo 專賣店 中壢sogo美津濃專櫃 溜溜酸菜魚專賣店 桃園中壢Sogo店 Garmin 中壢Sogo店 Roots中壢SOGO元化館 三合院（中壢sogo） Ikigai燒肉專門店-中壢Sogo店 涓豆腐 中壢Sogo店 聚北海道昆布鍋-中壢sogo店,"Yuanhua Rd, 357號5 樓, 桃園市, 320",shop=cosmetics,cafe,amenity=cafe,cafe
+tw,20470,medium,大立百貨A館資生堂,大立百貨A館 TALEES Department Store (A) 大立百货A馆,"五福三路57號, 高雄市, 801",shop=cosmetics,department_store,shop=department_store,department_store
+tw,20619,medium,Chongyo Mall,,台中市,shop=department_store,mall,shop=mall,mall
+tw,20628,medium,Pacific Mall Pingtung,,屏東市,shop=department_store,mall,shop=mall,mall
+tw,20886,medium,全國電子,E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"中正東路99號, 大園鄉, 桃園縣 337",shop=general_shop,mall,shop=mall,mall
+tw,20887,medium,全國電子,E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"新生路284號, 臺東市, 臺東縣 950",shop=general_shop,mall,shop=mall,mall
+tw,20888,medium,全國電子 Digital City,全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"公園路46號, 屏東市, 900",shop=general_shop,mall,shop=mall,mall
+tw,20889,medium,全國電子 數位家電體驗館-嘉義館門市,全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"興業西路228號, 嘉義市, 600",shop=general_shop,mall,shop=mall,mall
+tw,20891,medium,全國電子-竹圍門市,全國電子 竹圍門市 全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"No. 1-1號, Minsheng Rd, 新北市, 251",shop=general_shop,mall,shop=mall,mall
+tw,20892,medium,全國電子DigitalCity台中大雅店,全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"中清路三段1053號, 台中市, 428",shop=general_shop,mall,shop=mall,mall
+tw,20893,medium,全國電子彰化二門市,全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"中正路一段242號, 彰化市, 500",shop=general_shop,mall,shop=mall,mall
+tw,20894,medium,全國電子更生門市,全國電子 E-life Mall Choân-kok Tiān-chú Tsuân-kok Tiān-tsú,"更生路452號, 台東市, 950",shop=general_shop,mall,shop=mall,mall
+tw,20942,medium,微風市集-客家文物館,高雄市客家文物館 客家文物館 Hakka Museum ㄎㄜˋㄐㄧㄚㄨㄣˊㄨˋㄍㄨㄢˇ 客家文物馆 kèjiāwénwùguǎn,"同盟二路215號, 三民區, 高雄市 807",shop=general_shop,museum,tourism=museum,museum
+tw,20965,medium,Pop Circus星奇市 夢時代購物中心5F,統一夢時代購物中心美食街 Pop Circus 夢時代購物中心 Dream Mall ドリームモール(統一時代百貨) Palladium 夢時代購物中心選品店,"中華五路789號, 高雄市, 806",shop=general_shop,mall,shop=mall,mall
+tw,21035,medium,愛視時尚眼鏡-小港醫院眼鏡部,小港醫院 高雄市立小港醫院 Koahsiung Municipal Siaogang Hospital ㄒㄧㄠˇㄍㄤˇㄧㄩㄢˋ 小港医院 xiǎogǎngyīyuàn 小港醫院眼鏡部 高雄巿立小港醫院 Kmhk 視力保眼鏡-小港醫院眼鏡部,"Shanming Rd, 482號2樓, 高雄市, 812",shop=general_shop,hospital,amenity=hospital,hospital
+tw,21147,medium,全聯福利中心 PXMART 竹東仁愛店,全聯福利中心 Pxmart Choân-liân Hok-lī Tiong-sim Tsuân-liân Hok-lī Tiong-sim 竹東仁愛立體停車場 Zhudong Ren'ai Parking Tower 竹东仁爱立体停车场 竹東仁愛,"(31044)新竹縣竹東鎮仁愛路189號, 新竹縣",shop=grocery,parking,amenity=parking,parking
+tw,21169,medium,台灣楓康超市 青海店,台灣楓康超市 Taiwan Fresh Supermarket,"青海路二段520號, 台中市, 407",shop=grocery,supermarket,shop=supermarket,supermarket
+tw,21584,medium,Tom & Resort Plaza,,"市政北二路18-1號, 台中市, 407",shop=mall,resort,leisure=resort,resort
+tw,21651,medium,微風三總商店街,Breeze TSG Hospital,"成功路二段 325, 台北市",shop=mall,hospital,amenity=hospital,hospital
+tw,21653,medium,微風台大醫院商場,Breeze NTU Hospital,"中山南路 7, 台北市",shop=mall,hospital,amenity=hospital,hospital
+tw,22494,medium,澄清湖海洋奇珍園,Ocean Fantasy Museum,"大埤路32號, 高雄市, 833",tourism=aquarium,museum,tourism=museum,museum
+tw,22689,medium,玉井白色教堂,白色教堂 White church,"層林1-7號, 台南市, 714002",tourism=attraction,church,historic=church,church
+tw,23179,medium,The Pub. House,,"No. 39, Alley 41, Lane 291, Section 5, Songshan District, 10584",tourism=gallery,pub,amenity=pub,pub
+tw,23414,medium,A&L 戀灣旅棧,戀灣旅棧 A&L Hostel,"南灣路178號, 恆春鎮, 946",tourism=guest_house,hostel,tourism=hostel,hostel
+tw,23476,medium,夏漾旅店,Summer Delight Hostel,"南灣路 202, 屏東縣, 台灣省",tourism=guest_house,hostel,tourism=hostel,hostel
+tw,23562,medium,桃米慧來農莊民宿-南投民宿,慧來農莊民宿 Huilai Hostel,"桃米巷2-1號, 埔里鎮, 545",tourism=guest_house,hostel,tourism=hostel,hostel
+tw,23627,medium,米寶寶民宿,Mibao bao hostel,"慶福路 77, 臺東縣, 台灣省",tourism=guest_house,hostel,tourism=hostel,hostel
+tw,23781,medium,Easymind Guesthouse,,"12 Floor, No.66, Sec 1, Chengde Road, Taipei",tourism=hostel,guest_house,tourism=guest_house,guest_house
+tw,23795,medium,Guest House Taiwanmex,,"南京西路18巷18-1號2樓, Datong Qu, 臺灣 103",tourism=hostel,guest_house,tourism=guest_house,guest_house
+tw,23827,medium,NTNU Guesthouse,,Taipei,tourism=hostel,guest_house,tourism=guest_house,guest_house
+tw,23845,medium,So Sweet 3S Guest House,,"Zhongzheng District, 10044",tourism=hostel,guest_house,tourism=guest_house,guest_house
+tw,23853,medium,Taipei Ximen Zebra Apartment,斑馬屋 Zebra Apartment Zebra apartments,"西昌街29巷13號1樓, 台北市",tourism=hostel,apartment,tourism=apartment,apartment
+tw,23947,medium,新發文旅 Shin Fa Guest House,新發文旅,"屏東市新發巷8號, 屏東市",tourism=hostel,guest_house,tourism=guest_house,guest_house
+tw,24329,medium,阿飛衝浪店1館,阿飛衝浪旅店 Afei Surf Hostel,"屏東縣恆春鎮南灣路264號, Hengchun Township, Pingtung County 946",tourism=hotel,hostel,tourism=hostel,hostel
+tw,24661,high,MoNTUE北師美術館,北師美術館 Museum of National Taipei University of Education,"和平東路二段134號, 大安區, 台北市 106",tourism=museum,university,amenity=university,"university,museum"
+tw,24665,high,Old Hukou Catholic Church Museum,,"湖口老街108號, 湖口鄉, 303",tourism=museum,church,historic=church,"church,museum"
+tw,24674,high,Tamkang University Maritime Museum,,"Yingzhuan Rd, 151號海事博物館, 新北市, 251",tourism=museum,university,amenity=university,"university,museum"
+tw,24684,high,世界警察博物館,World Police Museum,"樹人路56號, 桃園市, 333",tourism=museum,police,amenity=police,"police,museum"
+tw,24712,high,台原亞洲偶戲博物館 Taiyuan Asian Puppet Theatre Museum,,"台北市西寧北路79-1號, 台北市",tourism=museum,theatre,amenity=theatre,"theatre,museum"
+tw,24749,high,國立臺灣大學醫學人文博物館,National Taiwan University Medical Humanities Museum 国立台湾大学医学人文博物館,"仁愛路一段1號, 中正區, T’ai-pei Shih 10051",tourism=museum,university,amenity=university,"university,museum"
+tw,24772,high,屏東國立海洋生物博物館,國立海洋生物博物館 National Museum of Marine Biology and Aquarium Kok-li̍p Hái-iûⁿ Seng-bu̍t Phok-bu̍t-koán Kok-li̍p Hái-iûnn Sing-bu̍t Phok-bu̍t-kuán,"後灣路2號, 車城鄉, 944",tourism=museum,aquarium,tourism=aquarium,"aquarium,museum"
+tw,24844,medium,澎湖警察文物館,Police Cultural Relic Hall 澎湖警察文物馆,"復興里臨海路40, Ma-kung, Penghu 880",tourism=museum,police,amenity=police,police
+tw,24886,medium,草山玉溪美術館 Garden 91,,,tourism=museum,garden,leisure=garden,garden
+tw,24906,high,郵政博物館 Post Office Museum,郵政博物館 Postal Museum ㄧㄡˊㄓㄥˋㄅㄛˊㄨˋㄍㄨㄢˇ 邮政博物馆 yóuzhèngbówùguǎn Iû-chèng Phok-bu̍t-koán Iû-tsìng Phok-bu̍t-kuán,"重慶南路2段45號, 中正區, 台北市 100",tourism=museum,post_office,amenity=post_office,"post_office,museum"
+tw,24933,medium,香草菲菲 Artemis Garden,宜蘭香草菲菲景觀餐廳 香草菲菲芳香植物博物館 宜蘭香草菲菲-Diy教室 香草菲菲,"內城路650號, 宜蘭縣, 員山鄉 26444",tourism=museum,garden,leisure=garden,garden

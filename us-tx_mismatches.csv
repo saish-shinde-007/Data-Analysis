@@ -1,0 +1,712 @@
+region,row,confidence,name,name_alt,address,current_category,suggested_value,suggested_category,all_keywords_in_name
+us-tx,23,medium,Bar V-K Ranch Airport,,"Sanger, TX",aeroway=aerodrome,bar,amenity=bar,bar
+us-tx,64,medium,College Station Airport,,"Houston, TX 77092",aeroway=aerodrome,college,amenity=college,college
+us-tx,91,medium,Easterwood Airport (CLL),Easterwood Airport Cafe Easterwood Airport,"1 McKenzie Terminal Blvd, College Station, TX 77845",aeroway=aerodrome,cafe,amenity=cafe,cafe
+us-tx,92,medium,"Eastwood Airport, College Station TX",,"College Station, TX",aeroway=aerodrome,college,amenity=college,college
+us-tx,297,medium,American Airlines Gate 3,,"700 Skyway Blvd, Tyler, TX 75704",aeroway=terminal,gate,unknown=gate,gate
+us-tx,311,medium,College Station - Astin Aviation - CLL (Private Flights Only),,"1770 George Bush Drive West, College Station, TX 77845",aeroway=terminal,college,amenity=college,college
+us-tx,330,medium,East Texas Regional Airport - Gate 1,East Texas Regional Airport (GGG) East Texas Regional Airport,"269 Terminal Cir, Longview, TX 75603",aeroway=terminal,gate,unknown=gate,gate
+us-tx,333,medium,Gate 3 (ABI),Gate 1 (ABI),"Abilene Regional Airport (ABI), Abilene, TX 79602",aeroway=terminal,gate,unknown=gate,gate
+us-tx,334,medium,Gate 4,,"Tyler, TX 75702",aeroway=terminal,gate,unknown=gate,gate
+us-tx,335,medium,Gate 7,,"8008 Herb Kelleher Way, Dallas, TX 75235",aeroway=terminal,gate,unknown=gate,gate
+us-tx,336,medium,Gate C39,Gate C35 Gate C36 Gate C38 Gate C37,"3200 East Airfield Drive, Dallas, TX 75261",aeroway=terminal,gate,unknown=gate,gate
+us-tx,337,medium,Gate C5,Gate C2 Gate C4 Gate C3,"3200 East Airfield Drive, Dallas, TX 75261",aeroway=terminal,gate,unknown=gate,gate
+us-tx,338,medium,Gate D20,Gate D18 Gate D15 Gate D17 Gate D16 Gate D14 Gate D12,"3200 East Airfield Drive, Dallas, TX 75261",aeroway=terminal,gate,unknown=gate,gate
+us-tx,339,medium,Gate E38B,Gate 35B Gate E35 Gate E36 Gate E38 Gate E37A Gate E37B Gate 38A Gate E37,"3200 East Airfield Drive, Dallas, TX 75261",aeroway=terminal,gate,unknown=gate,gate
+us-tx,361,medium,SJT- Gate 2,SJT- Gate 1,"San Angelo, TX",aeroway=terminal,gate,unknown=gate,gate
+us-tx,389,medium,Art Centre Theatre,,"1400 Summit Ave Ste E, Plano, TX 75074",amenity=arts_centre,theatre,amenity=theatre,theatre
+us-tx,412,medium,Bramblitt's Yellow Dog Art Bar and Gallery,,"219 E Hickory St, Denton, TX 76201-4217",amenity=arts_centre,gallery,tourism=gallery,"gallery,bar"
+us-tx,423,medium,Charlie Bullock's Art Studio & School,,"120 E Larkin St, Athens, TX 75751",amenity=arts_centre,school,amenity=school,school
+us-tx,424,medium,Church Street Performance Hall (formerly the Heard-craig Performance Hall),,"McKinney, TX, US, TX 75069",amenity=arts_centre,church,historic=church,church
+us-tx,426,medium,College town Renaissance center,,"1209 W Abram St, Arlington, TX 76013",amenity=arts_centre,college,amenity=college,college
+us-tx,436,medium,Dallas Black Dance Theatre,,"2700 Ann Williams Way, Dallas, TX 75201",amenity=arts_centre,theatre,amenity=theatre,"theatre,dance"
+us-tx,448,medium,F6 Art Lounge and F6 Gallery,,"308 W Main St, Arlington, TX 76010-7114",amenity=arts_centre,gallery,tourism=gallery,gallery
+us-tx,465,medium,Hill College Performing Arts Center,,"Hillsboro, TX",amenity=arts_centre,college,amenity=college,college
+us-tx,472,medium,Irving Garden & Arts Center,,"906 Senter Rd, Irving, TX 75060",amenity=arts_centre,garden,leisure=garden,garden
+us-tx,485,medium,Lifesong Dance Studio,,"Grapevine, TX 76051",amenity=arts_centre,dance,leisure=dance,dance
+us-tx,490,medium,Lubbock Municipal Garden & Arts Center (GAC),Lubbock Municipal Garden and Arts Center,"University Avenue 4215, Lubbock, TX 79412",amenity=arts_centre,garden,leisure=garden,garden
+us-tx,503,medium,Monahans High School Auditorium,,"903 S Betty Ave, Monahans, TX 79756-5021",amenity=arts_centre,school,amenity=school,school
+us-tx,507,medium,Nina Lune Gallery,,"601 S Prospect St, Amarillo, TX 79106-8655",amenity=arts_centre,gallery,tourism=gallery,gallery
+us-tx,513,medium,Park Cities Dance / The Dallas Conservatory,,"7979 Inwood Rd, Dallas, TX 75209-3300",amenity=arts_centre,dance,leisure=dance,dance
+us-tx,516,medium,Plaza Academy Fine Arts and Dance Studio,Plaza Academy Fine Arts & Dance Studio,"South Mill Street 221, Cleburne, TX 76033",amenity=arts_centre,dance,leisure=dance,dance
+us-tx,519,medium,Plaza Theatre,Plaza Theater,"West State Street 521, Garland, TX 75040",amenity=arts_centre,theatre,amenity=theatre,theatre
+us-tx,527,medium,Sam Houston State University- PAC,,"Huntsville, TX 77340",amenity=arts_centre,university,amenity=university,university
+us-tx,532,medium,"Spark Foundation: Dance, Art, Theater, Music",,"18603 Cedar Oaks Dr, Spring, TX 77379",amenity=arts_centre,dance,leisure=dance,dance
+us-tx,549,medium,The Galleries - Sunset Art Gallery Of Amarillo At Sunset Center,,"3701 Plains Blvd, Amarillo, TX 79102",amenity=arts_centre,gallery,tourism=gallery,gallery
+us-tx,561,medium,Warehouse Theatre & Gallery,,"119 W 6th Ave, Corsicana, TX 75110",amenity=arts_centre,theatre,amenity=theatre,"theatre,gallery"
+us-tx,571,medium,WISD Performing Arts Center At Waxahachie High School,,"Waxahachie, TX 75167",amenity=arts_centre,school,amenity=school,school
+us-tx,574,high,Amegy Bank ATM,,"1240 Garth Rd, Baytown, TX 77520",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,576,high,American National Bank of Texas - ATM,American National Bank of Texas,"401 East Highway 243, Canton, TX 75103",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,618,high,ATM American State Bank,American State Bank,"12300 State Highway 64 E, Tyler, TX 75707",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,619,high,ATM American State Bank,American State Bank,"304 N US Highway 69, Huntington, TX 75949",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,620,high,ATM American State Bank,American State Bank,"830 North First St, Timpson, TX 75975",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,632,high,ATM CITIZENS STATE BANK,Citizens State Bank,"117 EAST FIRST STREET, Groveton, TX 75845",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,643,high,ATM First National Bank,First National Bank,"710 W 11th St, Friona, TX 79035",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,644,high,ATM FIRST UNITED BANK,First united bank,"Southeast 34th Avenue 1900, Amarillo, TX 79118",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,661,high,ATM TEXAS REGIONAL BANK 11,,"201 NORTH FM RD 156, Ponder, TX 76259",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,677,medium,Bank of America,,"1454 Lockwood Dr Spc B-2, Houston, TX 77020",amenity=atm,bank,amenity=bank,bank
+us-tx,678,medium,Bank of America,,"9315 Spencer Hwy Ste D, La Porte, TX 77571",amenity=atm,bank,amenity=bank,bank
+us-tx,679,high,Bank of America ATM,,"2501 Texas Ave S, College Station, TX 77840",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,680,high,Bank of America ATM,,"16602 El Camino Real, Houston, TX 77062",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,681,high,Bank of America ATM,Bank of America,"2024 N Main St, Pearland, TX 77581",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,682,high,Bank of America ATM,,"114 W Parkwood Ave, Friendswood, TX 77546",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,683,high,Bank of America ATM,,"3020 W Camp Wisdom Rd, Grand Prairie, TX 75052",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,684,high,Bank of America ATM,,"2240 S Collins St, Arlington, TX 76010",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,685,high,Bank of America ATM,Bank of America,"50th & Slide, Lubbock, TX 79414",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,686,high,Bank of America ATM,,"3733 N Josey, Ste 117, Carrollton, TX 75006",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,687,high,Bank of America ATM,Bank of America,"1663 W Henderson St, Cleburne, TX 76033",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,688,high,Bank of America ATM,,"6766 Highway 6, Houston, TX 77083",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,689,high,Bank of America Drive-Thru ATM | Oak Cliff Motor Bank West,,"220 W 12th St, Dallas, TX 75208",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,722,high,Byte Federal Bitcoin ATM (Jackpot Truck Spot),,"14024 Almeda Rd, Houston, TX 77053",amenity=atm,truck,shop=truck,"truck,atm"
+us-tx,723,high,Byte Federal Bitcoin ATM (Liquor Library),,"7433 Oakmont Blvd, Fort Worth, TX 76132",amenity=atm,library,amenity=library,"library,atm"
+us-tx,726,high,Byte Federal Bitcoin ATM (Star Mart Convenience Store),,"4340 Harry Hines Blvd Ste a, Dallas, TX 75219",amenity=atm,convenience,shop=convenience,"convenience,atm"
+us-tx,784,high,First Financial Bank ATM,,"400 SW 25th Ave, Mineral Wells, TX 76067",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,785,high,First Financial Bank ATM,,"2010 Lamar St, Sweetwater, TX 79556",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,786,high,Guaranty Bank & Trust ATM,,"100 North First Street, Talco, TX 75487",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,787,high,Guaranty Bank & Trust ATM,,"6693 Farm Road 115, Scroggins, TX 75480",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,788,high,Happy State Bank ATM,,"710 E Main St, Happy, TX 79042",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,789,high,Happy State Bank ATM,,"100 Center Dr, Cactus, TX 79013",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,790,high,Happy State Bank ATM,,"616 Birch Avenue, Cactus, TX 79013",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,791,high,Happy State Bank ATM,,"104 E 12th St, Shamrock, TX 79079",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,792,high,Happy State Bank ATM,,"1101 E Broadway Ave, Sweetwater, TX 79556",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,793,high,Happy State Bank ATM,,"100 E Broadway St, Fritch, TX 79036",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,794,high,Happy State Bank ATM,,"201 N Main St, Lockney, TX 79241",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,836,high,Moody Bank - ATM,,"1700 Sydnor Lane, Galveston, TX 77554",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,839,medium,PlainsCapital Bank Personal Teller Machine,,"1699 Research Forest Dr., Suite 100, The Woodlands, TX 77380",amenity=atm,bank,amenity=bank,bank
+us-tx,842,high,Prosperity Bank - ATM,,"175 County Road 2345, Grapeland, TX 75844",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,843,high,Prosperity Bank - ATM,,"5855 Sienna Springs Way, Missouri City, TX 77459",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,855,high,SNB Bank ATM,,"10 S Main St, Booker, TX 79005",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,856,high,Texas First Bank ATM,,"15706 Highway 6, Santa Fe, TX 77517",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,857,high,Texas First Bank ATM,,"100 Grand Ave, Bacliff, TX 77518",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,858,high,U.S. Bank ATM,,"12901 Cabela Dr, Fort Worth, TX 76177",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,859,high,U.S. Bank ATM,,"650 South Griffin St, Dallas, TX 75202",amenity=atm,bank,amenity=bank,"bank,atm"
+us-tx,1112,high,Prosperity Bank - The Woodlands - College Park - Drive Thru Only,,"3205 College Park Dr, The Woodlands, TX 77384",amenity=bank,college,amenity=college,"college,bank"
+us-tx,1199,medium,Beer Garden,,"1119 S 55th St, Temple, TX 76504",amenity=bar,garden,leisure=garden,garden
+us-tx,1228,high,Cocktail Bar Verizon Theatre,,"Grand Prairie High School, 101 High School Dr, Grand Prairie, TX 75050",amenity=bar,theatre,amenity=theatre,"theatre,bar"
+us-tx,1257,medium,Fat Daddy's Sports & Spirits Cafe,,"West Debbie Lane 781, Mansfield, TX 76063",amenity=bar,cafe,amenity=cafe,cafe
+us-tx,1261,high,Fuel Bar & Grille,,"2616 E Belknap St, Fort Worth, TX 76111",amenity=bar,fuel,amenity=fuel,"fuel,bar"
+us-tx,1313,medium,Lowbrows Beer and Wine Garden,Lowbrows Beer & Wine Garden Lowbrow's Beer & Wine Garden,"200 S Washington St, Pilot Point, TX 76258-4523",amenity=bar,garden,leisure=garden,garden
+us-tx,1382,medium,Stadium Sports Grill,,"Belt Line Road 4872, Dallas, TX 75254",amenity=bar,stadium,leisure=stadium,stadium
+us-tx,1394,medium,Texas Beach Club,,"3771 Interstate Highway 30, Greenville, TX 75402",amenity=bar,beach,natural=beach,beach
+us-tx,1396,medium,Texas Stadium Skybox,,"Gate B6, DFW Airport, TX 75261",amenity=bar,stadium,leisure=stadium,stadium
+us-tx,1465,high,West End Marina Bar,West End Marina,"21706 Burnet Dr, Galveston, TX 77554",amenity=bar,marina,leisure=marina,"marina,bar"
+us-tx,1469,medium,Wizards Sports Cafe,,"747 S Central Expy, Richardson, TX 75080",amenity=bar,cafe,amenity=cafe,cafe
+us-tx,1581,medium,Bus Stop 497 - Guadalupe & 23rd (UT/West Mall),,"Austin, TX",amenity=bus_station,mall,shop=mall,mall
+us-tx,1683,medium,Greyhound: Bus Stop - Giddings Library,,"276 N Orange St, Giddings, TX 78942",amenity=bus_station,library,amenity=library,library
+us-tx,1687,medium,Greyhound: Bus Stop - Hernandez Restaurant,,"104 W 11th St, Friona, TX 79035",amenity=bus_station,restaurant,amenity=restaurant,restaurant
+us-tx,1694,medium,Greyhound: Bus Stop - Linden Fuel Center,,"814 US Highway 59 S, Linden, TX 75563",amenity=bus_station,fuel,amenity=fuel,fuel
+us-tx,1702,medium,Greyhound: Bus Stop - Roy Kelly Parking Garage,,"301 E 26th St, Bryan, TX 77803",amenity=bus_station,parking,amenity=parking,parking
+us-tx,1703,medium,Greyhound: Bus Stop - Salt Flat Cafe,,"10570 US Highway 62/180, Salt Flat, TX 79847",amenity=bus_station,cafe,amenity=cafe,cafe
+us-tx,1713,medium,Greyhound: Bus Stop - Stripes Convenience Store,,"2013 S Bridge St, Brady, TX 76825",amenity=bus_station,convenience,shop=convenience,convenience
+us-tx,1721,medium,Greyhound: Bus Stop - Texas State University,,"601 University Dr, San Marcos, TX 78666",amenity=bus_station,university,amenity=university,university
+us-tx,1722,medium,Greyhound: Bus Stop - University Oaks Shopping Center Ikea,,"151 University Oaks, Round Rock, TX 78665",amenity=bus_station,university,amenity=university,university
+us-tx,1850,medium,Aesthetic Back Bar,,"14114 Dallas Pkwy Ste 400, Dallas, TX 75254",amenity=business,bar,amenity=bar,bar
+us-tx,1857,medium,Alamo Parking Solutions,,"6105 Beverlyhill St Ste 102, Houston, TX 77057",amenity=business,parking,amenity=parking,parking
+us-tx,1902,medium,Resort Interval Interchange,,"14500 Highway 105 W, Conroe, TX 77304",amenity=business,resort,leisure=resort,resort
+us-tx,1935,high,Backroads Bakery And Cafe,,"Gordon, TX",amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+us-tx,1940,high,Bella Flan Bakery and Cafe,Bella Flan Bakery & Cafe,"819 W Arapaho Rd, Richardson, TX 75080-5038",amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+us-tx,1959,medium,Brochstein Pavilion (Rice University),,"Houston, TX 77005",amenity=cafe,university,amenity=university,university
+us-tx,1973,medium,Chartier Wine and Coffee Bar,Charter Wine And Coffee Bar,"206 E Main St, Naples, TX 75568",amenity=cafe,bar,amenity=bar,bar
+us-tx,1975,high,Children’s Adventure Garden Cafe,Children's Adventure Garden Café Childrens Adventure Garden Cafe,"Dallas, TX 75218",amenity=cafe,garden,leisure=garden,"garden,cafe"
+us-tx,1990,high,Countryside Cafe & Bakery,,"12108 State Highway 21 E, Midway, TX 75852",amenity=cafe,bakery,shop=bakery,"bakery,cafe"
+us-tx,2048,medium,Italia Express (Richland Mall),,"6001 W Waco Dr, Waco, TX 76710",amenity=cafe,mall,shop=mall,mall
+us-tx,2049,medium,Jamisons Bakery and Coffee,,"5202 Wilmington St # 3, Houston, TX 77033",amenity=cafe,bakery,shop=bakery,bakery
+us-tx,2090,medium,Mr. C's Dugout @Galveston College,,"4015 Ave q (Student Center) Galveston, TX 77550, EE. UU., Galveston, TX 77550",amenity=cafe,college,amenity=college,college
+us-tx,2101,high,Pam's Cafe and Convenience Store,,"4880 Tin Top Rd, Weatherford, TX 76087-8076",amenity=cafe,convenience,shop=convenience,"convenience,cafe"
+us-tx,2151,high,St Lukes Hospital Cafe,,"Floyd Curl, San Antonio, TX 78229",amenity=cafe,hospital,amenity=hospital,"hospital,cafe"
+us-tx,2175,medium,The Acai Bar,,"476 S FM 548, Forney, TX 75126-4100",amenity=cafe,bar,amenity=bar,bar
+us-tx,2190,medium,The Hatch at Irving Bible Church,,"2435 Kinwest Pkwy, Irving, TX 75063",amenity=cafe,church,historic=church,church
+us-tx,2202,medium,Trinity Street Coffee Bar,,"110 N Trinity St, Decatur, TX 76234",amenity=cafe,bar,amenity=bar,bar
+us-tx,2214,high,Wesley’s Cafe & Playground,,"Southlake, TX 76092",amenity=cafe,playground,leisure=playground,"playground,cafe"
+us-tx,2272,medium,Bay Area Auto & Truck Rental,,"2800 Gulf Fwy, Dickinson, TX 77539",amenity=car_rental,truck,shop=truck,truck
+us-tx,2328,medium,Budget Truck Rental,,"19177 Preston Road, Suite 190A, Dallas, TX 75252",amenity=car_rental,truck,shop=truck,truck
+us-tx,2515,medium,U-Save Car & Truck Rental,,"205 N Earl Rudder Fwy, Bryan, TX 77802",amenity=car_rental,truck,shop=truck,truck
+us-tx,2542,medium,Big D Truck Wash,,"Loop 254 West 1605, Ranger, TX 76470",amenity=car_wash,truck,shop=truck,truck
+us-tx,2543,medium,Big Rig Truck & RV Wash,,"450 Leary Rd, Texarkana, TX 75501",amenity=car_wash,truck,shop=truck,truck
+us-tx,2545,medium,Blue Beacon Truck Wash,,"34245 Lyndon B Johnson Fwy, Dallas, TX 75241-7216",amenity=car_wash,truck,shop=truck,truck
+us-tx,2613,medium,eagle truck wash,,"7540 E Interstate 40, Amarillo, TX 79118",amenity=car_wash,truck,shop=truck,truck
+us-tx,2615,medium,Eco Car Spa- Stonebriar Mall,,"2601 Preston Rd Ste 1262, Frisco, TX 75034",amenity=car_wash,mall,shop=mall,mall
+us-tx,2632,medium,Great White Truck Wash,,"86771 Interstate 20, Santo, TX 76472",amenity=car_wash,truck,shop=truck,truck
+us-tx,2682,medium,Martens truck wash,,"1489 N Highway 137, Lamesa, TX 79331-1920",amenity=car_wash,truck,shop=truck,truck
+us-tx,2733,medium,Runway Truck Wash,,"2000 S I-45, Hutchins, TX 75141-1218",amenity=car_wash,truck,shop=truck,truck
+us-tx,2794,medium,TWA Truck Wash,,"8802 Tigres Ave, Texarkana, TX 75503",amenity=car_wash,truck,shop=truck,truck
+us-tx,2796,high,University Car Wash & Oil Service,,"3124 Collinsworth St, Fort Worth, TX 76107-6537",amenity=car_wash,university,amenity=university,"university,car_wash"
+us-tx,2834,high,Speaking Rock Casino And Entertainment,,"122 S Old Pueblo Dr, Ysleta del Sur Pueblo, TX 79907",amenity=casino,entertainment,leisure=entertainment,"entertainment,casino"
+us-tx,2882,medium,Champions at International Leadership of Texas College Station,"International Leadership of Texas, College Station K-8","Longmire Drive 3610, 77845",amenity=childcare,college,amenity=college,college
+us-tx,3100,medium,The Children's Garden,,"5965 Babcock Rd, San Antonio, TX 78240-2137",amenity=childcare,garden,leisure=garden,garden
+us-tx,3122,medium,University Kids,,"2760 Trinity Mills Rd E, Carrollton, TX 75006-2176",amenity=childcare,university,amenity=university,university
+us-tx,3156,medium,AMC Entertainment,,"4090 Barton Crk, Highland Village, TX 75077-3217",amenity=cinema,entertainment,leisure=entertainment,entertainment
+us-tx,3157,medium,AMC Entertainment,,"201 Tall Pines Ave, Longview, TX 75605-4633",amenity=cinema,entertainment,leisure=entertainment,entertainment
+us-tx,3161,medium,AMC Irving Mall 14,,"2433 Irving Mall, Irving, TX 75062",amenity=cinema,mall,shop=mall,mall
+us-tx,3176,medium,B&B Port Arthur Central Mall 10,B&B Port Arthur Central Mall 1,"3100 Farm to Market Road 365, Port Arthur, TX 77642",amenity=cinema,mall,shop=mall,mall
+us-tx,3217,medium,Cinemark College Station and XD,,"1401 Earl Rudder Fwy S, College Station, TX 77845",amenity=cinema,college,amenity=college,college
+us-tx,3224,medium,Cinemark Mall de Las Aguilas,,"South Bibb Avenue 455, Eagle Pass, TX 78852",amenity=cinema,mall,shop=mall,mall
+us-tx,3228,medium,Cinemark North East Mall 18 and XD,,"1101 Melbourne Rd, Suite 6000, Hurst, TX 76053",amenity=cinema,mall,shop=mall,mall
+us-tx,3257,medium,Coyote Drive In Playground,,"Fort Worth, TX",amenity=cinema,playground,leisure=playground,playground
+us-tx,3266,medium,EVO Entertainment,,"Kyle Crossing 3200, Kyle, TX 78640",amenity=cinema,entertainment,leisure=entertainment,entertainment
+us-tx,3282,medium,Galveston PREMIERE 11 West Beach,,Seawall Boulevard 8902,amenity=cinema,beach,natural=beach,beach
+us-tx,3285,medium,Grand Prairie PREMIERE LUX Ciné 10 & Pizza Pub,Grand Prairie Premiere LUX 10 and Pizza Pub,"East Westchester Parkway 510, Grand Prairie, TX 75052",amenity=cinema,pub,amenity=pub,pub
+us-tx,3293,medium,Hooky Entertainment,,"10550 IH-10 E, Baytown, TX 77523",amenity=cinema,entertainment,leisure=entertainment,entertainment
+us-tx,3310,medium,Mall Del Norte Movies,,"Laredo, TX",amenity=cinema,mall,shop=mall,mall
+us-tx,3328,medium,North East Mall 18 and XD,,"Melbourne Road 1101, Hurst, TX 76054",amenity=cinema,mall,shop=mall,mall
+us-tx,3344,medium,Ridgmar Mall 13 and XD,,"2300 Green Oaks Rd, Fort Worth, TX 76116",amenity=cinema,mall,shop=mall,mall
+us-tx,3367,medium,Starplex Cinemas Stadium 12,,"600 N FM-548, Forney, TX 75126-6274",amenity=cinema,stadium,leisure=stadium,stadium
+us-tx,3410,medium,Anna Family Healthcare,,"813 W White St Ste 100, Anna, TX 75409",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3418,medium,Aveanna Healthcare,,"930 W Centerville Rd, Garland, TX 75041",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3419,medium,Aveanna Healthcare,,"915 W Exchange Pkwy, Allen, TX 75013",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3533,medium,HealthCARE Express Urgent Care,,"Loop 59 106, Atlanta, TX 75551",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3541,medium,Innovative Healthcare Dallas,,"11882 Greenville Ave, Dallas, TX 75243",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3603,medium,Occupational Healthcare - Occupational & Family Medicine,,"610 S Main St, Highlands, TX 77562",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3614,medium,Premier HealthCare Center,,"1902 50th St, Lubbock, TX 79412",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3656,high,Texana Behavioral Healthcare Clinic,,"400 Avenue F, Bay City, TX 77414-4102",amenity=clinic,healthcare,amenity=healthcare,"healthcare,clinic"
+us-tx,3688,medium,Vitality Women's Healthcare,,"1925 N Grand Ave, Gainesville, TX 76240",amenity=clinic,healthcare,amenity=healthcare,healthcare
+us-tx,3753,medium,Cosmic Coffee and Beer Garden,Cosmic Coffee + Beer Garden,"121 Pickle Rd, Austin, TX 78704-7176",amenity=coffee_shop,garden,leisure=garden,garden
+us-tx,3812,medium,IAH - Starbucks Terminal E,,"Houston, TX",amenity=coffee_shop,terminal,aeroway=terminal,terminal
+us-tx,3814,medium,Island Joe's Coffee and Gallery,,"13919 S. Padre Island Dr., North Padre Island, TX 78418",amenity=coffee_shop,gallery,tourism=gallery,gallery
+us-tx,4135,medium,KD Studio Theatre,,"2600 N Stemmons Fwy, Dallas, TX 75207",amenity=college,theatre,amenity=theatre,theatre
+us-tx,4145,high,Lone Star College System - University Park,,"20515 State Highway 249, Houston, TX 77070",amenity=college,university,amenity=university,"university,college"
+us-tx,4151,high,Martel College (Rice University),,"6100 Main St, Houston, TX 77005",amenity=college,university,amenity=university,"university,college"
+us-tx,4163,medium,National American University,,"18600 Lyndon B Johnson Fwy, Mesquite, TX 75150",amenity=college,university,amenity=university,university
+us-tx,4271,high,University of Houston College of Nursing,,"14004 University Blvd, Sugar Land, TX 77479",amenity=college,university,amenity=university,"university,college"
+us-tx,4272,high,University Of Texas At Tyler Ben And Maytee Fisch College of Pharmacy,,"3900 University Blvd, Tyler, TX 75799",amenity=college,university,amenity=university,"university,pharmacy,college"
+us-tx,4281,high,UT Tyler College of Pharmacy,,"3900 University Blvd # 120, Tyler, TX 75701",amenity=college,pharmacy,amenity=pharmacy,"pharmacy,college"
+us-tx,4300,medium,Addison Conference and Theatre Centre,,"15650 Addison Rd, Addison, TX 75001",amenity=conference_centre,theatre,amenity=theatre,theatre
+us-tx,4306,medium,Collin College Wylie Campus Conference Center,,"391 Country Club Road, Wylie, TX 75098",amenity=conference_centre,college,amenity=college,college
+us-tx,4325,medium,Granbury Resort Conference Center,Lake Granbury Conference Center,"621 E Pearl St, Granbury, TX 76048",amenity=conference_centre,resort,leisure=resort,resort
+us-tx,4330,medium,Living Legends Conference Center At Collin College,,"2800 E Spring Creek Pkwy, Plano, TX 75074",amenity=conference_centre,college,amenity=college,college
+us-tx,4419,medium,Dallas Parking Ticket & Court,,"2014 Main St, Dallas, TX 75201",amenity=courthouse,parking,amenity=parking,parking
+us-tx,4631,medium,West University Place Municipal Court,,"3800 University Blvd, West University Place, TX 77005",amenity=courthouse,university,amenity=university,university
+us-tx,4643,medium,Bath House Pollinator Garden,,"521 E Lawther Dr, Dallas, TX 75218-3311",amenity=cultural_centre,garden,leisure=garden,garden
+us-tx,4666,medium,Performance Hall at Cedar Valley College,,"Dallas, TX",amenity=cultural_centre,college,amenity=college,college
+us-tx,4669,medium,San Antonio Garden Center,,"North New Braunfels Avenue 3310, San Antonio, TX 78209",amenity=cultural_centre,garden,leisure=garden,garden
+us-tx,4946,medium,Susan Ellison Dentistry & Cosmetics DDS,Dr. Susan Ellison Dentistry & Cosmetics Susan Ellison Dentistry & Cosmetics,"12850 Jones Rd Ste 103, Houston, TX 77070",amenity=dentist,cosmetics,shop=cosmetics,cosmetics
+us-tx,4984,medium,Airline Complete Healthcare,,"7333 North Fwy #430, Houston, TX 77076",amenity=doctors,healthcare,amenity=healthcare,healthcare
+us-tx,5101,medium,Family Healthcare,,"1905 N Margaret Ave, Kirbyville, TX 75956-1652",amenity=doctors,healthcare,amenity=healthcare,healthcare
+us-tx,5102,medium,Family Healthcare of Rockwall,,"2265 N Lakeshore Dr Ste 101, Rockwall, TX 75087",amenity=doctors,healthcare,amenity=healthcare,healthcare
+us-tx,5176,medium,Mhmg West University Primary Care,,"3525 W Holcombe Blvd, Houston, TX 77025",amenity=doctors,university,amenity=university,university
+us-tx,5208,medium,"Primary Care - St. Joseph and Texas A&M Health Network (University Dr) - Bryan, TX",,"3201 University Dr E Ste 425, Bryan, TX 77802",amenity=doctors,university,amenity=university,university
+us-tx,5305,medium,Alamo Truck Driver Training,,"4300 Southeast Dr, San Antonio, TX 78222",amenity=driving_school,truck,shop=truck,truck
+us-tx,5374,medium,Continental Truck Driving Training,,"1666 N Hampton Rd Ste 200, Desoto, TX 75115",amenity=driving_school,truck,shop=truck,truck
+us-tx,5470,medium,Lone Star Truck Driving Academy - Dallas,,"West Wheatland Road 4041, Dallas, TX 75237",amenity=driving_school,truck,shop=truck,truck
+us-tx,5473,medium,Lufkin Truck Driving Academy,,"2006 N Timberland Dr, Lufkin, TX 75901",amenity=driving_school,truck,shop=truck,truck
+us-tx,5505,medium,Reyna CDL Truck Driver Training,,"1763 S General Mcmullen Dr, San Antonio, TX 78237",amenity=driving_school,truck,shop=truck,truck
+us-tx,5536,medium,Speedy's CDL Training and Truck Rental,Speedy's CDL training & Truck Rental,"100 Rainbow Lake Rd, Anthony, TX 79821",amenity=driving_school,truck,shop=truck,truck
+us-tx,5611,medium,Belltower Chapel & Garden,,"3712 Wichita St, Fort Worth, TX 76119",amenity=events_venue,garden,leisure=garden,garden
+us-tx,5633,medium,Connellee Hotel & Civic Center,,"209 W Main St, Eastland, TX 76448",amenity=events_venue,hotel,tourism=hotel,hotel
+us-tx,5663,medium,Fashion Industry Gallery,,"1807 Ross Ave, Dallas, TX 75201",amenity=events_venue,gallery,tourism=gallery,gallery
+us-tx,5665,medium,Fiesta Gardens,Fiesta Garden,"5220 Duncanville Rd, Dallas, TX 75236-1838",amenity=events_venue,garden,leisure=garden,garden
+us-tx,5674,medium,Garden of Dreams,,"2800 Randy St, Amarillo, TX 79124",amenity=events_venue,garden,leisure=garden,garden
+us-tx,5772,medium,River Oaks Garden Club Forum,River Oaks Garden Club,"2503 Westheimer Rd, Houston, TX 77098-1321",amenity=events_venue,garden,leisure=garden,garden
+us-tx,5784,medium,Sisterdale Dance Hall,Sisterdale Dancehall,"Sisterdale Road 1210, Boerne, TX 78006",amenity=events_venue,dance,leisure=dance,dance
+us-tx,5798,medium,Texas Trust CU Theatre at Grand Prairie,,"1001 Performance Pl, Grand Prairie, TX 75050",amenity=events_venue,theatre,amenity=theatre,theatre
+us-tx,5838,medium,The Texas Trust CU Theatre,Texas Trust CU Theatre,"Texas Trust CU Theatre, 1001 Performance Pl, Grand Prairie, TX 75050-7965",amenity=events_venue,theatre,amenity=theatre,theatre
+us-tx,5860,medium,Victoria College Emerging Technology Complex,,"Lone Tree Road 7403, Victoria, TX 77905",amenity=events_venue,college,amenity=college,college
+us-tx,5982,medium,Nopalitos Taco Truck,,"933 County Road 805, Cleburne, TX 76031",amenity=fast_food,truck,shop=truck,truck
+us-tx,6486,medium,Chestnut Grove Food Truck Court,,"Chestnut Street 710, Bastrop, TX 78602",amenity=food_court,truck,shop=truck,truck
+us-tx,6489,medium,Conservatory Underground Beer Garden & Food Hall,,"1010 Prairie St, Houston, TX 77002",amenity=food_court,garden,leisure=garden,garden
+us-tx,6561,medium,Hubbard Food Truck Park,,"106 NE 3rd St, Hubbard, TX 76648",amenity=food_court,truck,shop=truck,truck
+us-tx,6575,medium,Main Streat by H-E-B Food Hall and Bar,,"East 51st Street 1801, Austin, TX 78723",amenity=food_court,bar,amenity=bar,bar
+us-tx,6584,medium,Metcenter Food Truck Court,,"Austin, TX 78744",amenity=food_court,truck,shop=truck,truck
+us-tx,6613,medium,University of Houston Downtown / UHD Cafeteria,,"1 Main St Fl 3, Houston, TX 77002",amenity=food_court,university,amenity=university,university
+us-tx,6793,medium,Salt Creek Grocery & Grill,,"9098 West Highway 199, Springtown, TX 76082",amenity=fuel,grocery,shop=grocery,grocery
+us-tx,6947,medium,Bellville Urgent Care Clinic,,"1412 S Front St, Bellville, TX 77418",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,6979,medium,Community Care Center (Donley County Hospital District),,"10 Medical Dr, Clarendon, TX 79226",amenity=healthcare,hospital,amenity=hospital,hospital
+us-tx,6995,medium,Cypress Family Clinic,,"8931 Fry Rd, Cypress, TX 77433-6883",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7008,medium,Fast Track Clinic,,"2600 Lockwood St Ste C, Tahoka, TX 79373",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7025,medium,Harris County Hospital District,,"3550 Swingle Rd, Houston, TX 77047",amenity=healthcare,hospital,amenity=hospital,hospital
+us-tx,7042,medium,Hudson Cafe @ Carlyle Rehab,,"Southlake, TX",amenity=healthcare,cafe,amenity=cafe,cafe
+us-tx,7051,medium,Jps Health Center - Diamond Hill Pharmacy,,"3308 Deen Rd, Fort Worth, TX 76106-6524",amenity=healthcare,pharmacy,amenity=pharmacy,pharmacy
+us-tx,7097,medium,Metrocare Services at Skillman — Center & Pharmacy,,"9708 Skillman St, Dallas, TX 75243",amenity=healthcare,pharmacy,amenity=pharmacy,pharmacy
+us-tx,7109,medium,Onalaska Family Clinic,,"14181 US Highway 190 W, Onalaska, TX 77360",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7132,medium,Raffa Clinic,,"Jordan Street 2612, Greenville, TX 75401",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7158,medium,Specialty Clinic,,"146 E Hospital Dr Ste 102, Angleton, TX 77515",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7165,medium,Tenaha Clinic Hope Project,,"157 Wall St, Tenaha, TX 75974-5413",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7192,medium,Tulia Rural Health Clinic,,"105 Hospital Ave, Tulia, TX 79088",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7202,medium,UTMB Family Health Clinic,,"2401 FM 646 Rd W Ste C, Dickinson, TX 77539",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7215,medium,Wise Health Clinics,Health Wise Clinic,"2014 Ben Merritt Dr Ste A, Decatur, TX 76234",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7216,medium,Women's Health Clinic,,"100 W 30th Ave Ste 106, Pampa, TX 79065",amenity=healthcare,clinic,amenity=clinic,clinic
+us-tx,7346,medium,HCA Houston Healthcare Northwest - Emergency Room,HCA Houston Northwest Emergency Room Emergency Room at HCA Houston Northwest,"710 Cypress Creek Pkwy, Houston, TX 77090",amenity=hospital,healthcare,amenity=healthcare,healthcare
+us-tx,7520,medium,A Garden for Children Child Development Center,,"840 North Blvd, Universal City, TX 78148",amenity=kindergarten,garden,leisure=garden,garden
+us-tx,7588,medium,Farias ECC Garden and Outdoor Classroom,,"Houston, TX",amenity=kindergarten,garden,leisure=garden,garden
+us-tx,7589,medium,First Baptist Church Preschool- Hemphill,,"301 Mann St, Hemphill, TX 75948-7253",amenity=kindergarten,church,historic=church,church
+us-tx,7733,medium,Primrose School of College Station,,"1021 Arrington Rd, College Station, TX 77845",amenity=kindergarten,college,amenity=college,"college,school"
+us-tx,8190,medium,Folk Market At Avant Garden,,"Houston, TX",amenity=marketplace,garden,leisure=garden,garden
+us-tx,8191,medium,Food Truck Park,,"225 W Crawford St., Denison, TX 75020",amenity=marketplace,truck,shop=truck,truck
+us-tx,8366,medium,Boogies Bar,,"2146 E US Highway 287, Groveton, TX 75845",amenity=nightclub,bar,amenity=bar,bar
+us-tx,8385,medium,Church Htx,,"Houston, TX 77011",amenity=nightclub,church,historic=church,church
+us-tx,8386,medium,Circle Lounge & Cafe,,"Dallas, TX 75287",amenity=nightclub,cafe,amenity=cafe,cafe
+us-tx,8393,medium,Club Casino,,"10128 Telephone Rd, Houston, TX 77075-2945",amenity=nightclub,casino,amenity=casino,casino
+us-tx,8471,medium,Five Two One Sports Bar & Night Club,,"9903 FM 521 Rd, Rosharon, TX 77583",amenity=nightclub,bar,amenity=bar,bar
+us-tx,8486,medium,Havana Bar & Grill,,"4006 Cedar Springs Rd, Dallas, TX 75219",amenity=nightclub,bar,amenity=bar,bar
+us-tx,8506,medium,Kong's Arcade and Fun Bar,,"1707 Texas Ave, Lubbock, TX 79401",amenity=nightclub,bar,amenity=bar,bar
+us-tx,8517,medium,La Puerta Roja/The Red Door Exclusive Dance Club,,"10520 Gulf Fwy, Houston, TX 77034-1858",amenity=nightclub,dance,leisure=dance,dance
+us-tx,8522,medium,Liquid Zoo,,Maple Avenue 4122,amenity=nightclub,zoo,tourism=zoo,zoo
+us-tx,8528,medium,Mavericks Dance ★ Hall,Mavericks Dance Hall,"5866 Grandscape Blvd, The Colony, TX 75056",amenity=nightclub,dance,leisure=dance,dance
+us-tx,8546,medium,Old School Texas West,Texas Old Scool West,"2132 Tin Top Rd, Weatherford, TX 76086-5591",amenity=nightclub,school,amenity=school,school
+us-tx,8581,medium,Shenanigans and Confetti's Beach Club,,"1548 11th St, Huntsville, TX 77340-3816",amenity=nightclub,beach,natural=beach,beach
+us-tx,8599,medium,The Church,,"4322 Elm St, Dallas, TX 75226",amenity=nightclub,church,historic=church,church
+us-tx,8919,medium,Amazon Locker - Tow-Truck,,"Rockwall Travel Center, 2105 S Goliad St, Rockwall, TX 75032-4821",amenity=parcel_locker,truck,shop=truck,truck
+us-tx,8938,medium,1187 Truck Storage,,"8010 Rendon Bloodworth Rd, Mansfield, TX 76063",amenity=parking,truck,shop=truck,truck
+us-tx,8958,medium,Alley Theatre Center Garage,Alley Theatre Garage,"500 Louisiana St, Houston, TX 77002-1625",amenity=parking,theatre,amenity=theatre,theatre
+us-tx,8964,medium,Bank of America Tower Garage,Bank Of America Tower,"800 Capitol St, Houston, TX 77002",amenity=parking,bank,amenity=bank,bank
+us-tx,9092,high,Nix Hospital Valet Parking,,"414 Navarro St, San Antonio, TX 78205, United States, San Antonio, TX 78205",amenity=parking,hospital,amenity=hospital,"hospital,parking"
+us-tx,9094,medium,NRG Stadium Blue Lot,,"Houston, TX 77054",amenity=parking,stadium,leisure=stadium,stadium
+us-tx,9204,high,Stadium Parking,,"709 Stadium Dr, Arlington, TX 76011",amenity=parking,stadium,leisure=stadium,"stadium,parking"
+us-tx,9755,medium,Saint john Paul II University Parish,St. John Paul II University Parish,"McCormick Street 909, Denton, TX 76201",amenity=place_of_worship,university,amenity=university,university
+us-tx,9854,medium,Omnimax Theatre,,"2579 S TX-289-LOOP, Lubbock, TX 79423-1400",amenity=planetarium,theatre,amenity=theatre,theatre
+us-tx,9861,medium,Scobee Education Center at San Antonio College,,"1819 N Main Ave, San Antonio, TX 78212",amenity=planetarium,college,amenity=college,college
+us-tx,10024,high,Lamar University Police Department,,"211 Redbird Ln, Beaumont, TX 77705-9801",amenity=police,university,amenity=university,"university,police"
+us-tx,10138,high,University Police Department,,"Monroe Street 1901, Commerce, TX 75428",amenity=police,university,amenity=university,"university,police"
+us-tx,10207,medium,United States Government,,"210 E Broadway St, Big Sandy, TX 75755",amenity=post_office,government,office=government,government
+us-tx,10701,medium,South Texas Family Residential Center,,"West Highway 85 1925, Dilley, TX 78017",amenity=prison,residential,landuse=residential,residential
+us-tx,10792,high,Cellarman's Pub & Brewery,,"2130 Texoma Pkwy, Sherman, TX 75090",amenity=pub,brewery,craft=brewery,"brewery,pub"
+us-tx,10793,medium,Champs Sports Bar & Grill,,"5028 50th St, Lubbock, TX 79414-3421",amenity=pub,bar,amenity=bar,bar
+us-tx,10799,high,College Street Pub,,"North College Street 210, Waxahachie, TX 75165",amenity=pub,college,amenity=college,"college,pub"
+us-tx,10807,high,Draught House Pub and Brewery,Draught House Pub & Brewery,"Medical Parkway 4112, Austin, TX 78756",amenity=pub,brewery,craft=brewery,"brewery,pub"
+us-tx,10832,high,Hilton Houston Plaza Smoking Garden & Pub,,"Houston, TX",amenity=pub,garden,leisure=garden,"garden,pub"
+us-tx,10839,medium,J Bar Corral Club,J Corral Club,"9686 Industrial Rd, Justin, TX 76247-7900",amenity=pub,bar,amenity=bar,bar
+us-tx,10886,medium,RT's Bar,,"1100 Dallas Dr, Denton, TX 76205",amenity=pub,bar,amenity=bar,bar
+us-tx,10948,high,Trinity Hall Pub & Restaurant,,"5321 E Mockingbird Ln Ste 250, Dallas, TX 75206",amenity=pub,restaurant,amenity=restaurant,"restaurant,pub"
+us-tx,11149,high,Montgomery County Precinct 3 Residential Recycling Facility,,"1122 Pruitt Rd, Spring, TX 77380",amenity=recycling,residential,landuse=residential,"residential,recycling"
+us-tx,11330,medium,Dog Haus Biergarten,,"4000 Bagpiper Way, Arlington, TX 76018",amenity=restaurant,biergarten,amenity=biergarten,biergarten
+us-tx,11532,medium,The Big Texan Steak Ranch & Brewery,The Big Texan Steak Ranch Big Texan Steak Ranch,"7701 Interstate 40 Access Rd, Amarillo, TX 79118",amenity=restaurant,brewery,craft=brewery,brewery
+us-tx,11542,medium,The Wooden Spoon Kitchen and Bakery,,"South Broadway Street 1133, La Porte, TX 77571",amenity=restaurant,bakery,shop=bakery,bakery
+us-tx,11628,medium,Dance Academy of Pampa,,"1201 N Hobart St # 1D, Pampa, TX 79065",amenity=school,dance,leisure=dance,dance
+us-tx,11804,medium,Taps and Matts Dance Studio,Taps & Matts Dance Studio,"1109 N Fulton St, Wharton, TX 77488-3127",amenity=school,dance,leisure=dance,dance
+us-tx,11808,high,Texas A&M University School of Law,,"1515 Commerce St, Fort Worth, TX 76102",amenity=school,university,amenity=university,"university,school"
+us-tx,11860,high,Zion Lutheran Church and School,Zion Lutheran Church & School Zion Lutheran Church,"6001 Farm to Market Road 1105, Georgetown, TX 78626",amenity=school,church,historic=church,"church,school"
+us-tx,11864,medium,Abilene High School Auditorium,,"Abilene, TX",amenity=theatre,school,amenity=school,school
+us-tx,11872,medium,Angelina College Theatreo,,"Lufkin, TX 75901",amenity=theatre,college,amenity=college,college
+us-tx,11875,high,Austin College Ida Green Theatre,,"Sherman, TX",amenity=theatre,college,amenity=college,"college,theatre"
+us-tx,11878,medium,Bank of America Auditorium,,"Addison, TX 75001",amenity=theatre,bank,amenity=bank,bank
+us-tx,11909,medium,Clyde High School Naoma Huff Performing Arts Center,,"Clyde, TX",amenity=theatre,school,amenity=school,school
+us-tx,11910,medium,College Park High School Auditorium,,"3701 College Park Dr, The Woodlands, TX 77384-4816",amenity=theatre,college,amenity=college,"college,school"
+us-tx,11931,high,Eastfield College Theatre,,"3737 Motley Dr, Mesquite, TX 75150",amenity=theatre,college,amenity=college,"college,theatre"
+us-tx,11939,medium,ETAMU University Playhouse,,"2101 University Dr, Commerce, TX 75428",amenity=theatre,university,amenity=university,university
+us-tx,11958,medium,Grayson College Auditorium,,"Denison, TX 75020",amenity=theatre,college,amenity=college,college
+us-tx,11963,medium,Hebron High School Auditorium,,,amenity=theatre,school,amenity=school,school
+us-tx,11992,medium,Lewisville High School Stuver Auditorium,,"1098 W Main St, Lewisville, TX 75067-3518",amenity=theatre,school,amenity=school,school
+us-tx,12016,medium,Mesquite High School Auditorium,,"Mesquite, TX",amenity=theatre,school,amenity=school,school
+us-tx,12024,medium,Naaman Forest High School Auditorium,,"Garland, TX 75040",amenity=theatre,school,amenity=school,school
+us-tx,12037,medium,PAC at Northwest High School,,"2301 Texan Dr, Justin, TX 76247",amenity=theatre,school,amenity=school,school
+us-tx,12067,medium,Rockwall High School Performing Arts Center,,"1201 T L Townsend Dr, Rockwall, TX 75087-4920",amenity=theatre,school,amenity=school,school
+us-tx,12137,high,University of Texas at Dallas University Theatre,,"800 W Campbell Rd, Richardson, TX 75080",amenity=theatre,university,amenity=university,"university,theatre"
+us-tx,12150,medium,Wakeland High School Auditorium,,"Frisco, TX 75034",amenity=theatre,school,amenity=school,school
+us-tx,12152,medium,Wichita Theater Performing Arts Centre,Wichita Theater Performing Art Centre,"919 Indiana Ave, Wichita Falls, TX 76301-6714",amenity=theatre,arts_centre,amenity=arts_centre,arts_centre
+us-tx,12154,medium,Winona High School Auditorium,,"Winona, TX 75792",amenity=theatre,school,amenity=school,school
+us-tx,12204,medium,Cedar Hill Government Center,,"285 Uptown Blvd, Cedar Hill, TX 75104",amenity=townhall,government,office=government,government
+us-tx,12230,medium,"City of Denison, Texas Government",,"300 W Main St, Denison, TX 75020-3245",amenity=townhall,government,office=government,government
+us-tx,12314,medium,Jamaica Beach City Hall,,"San Luis Pass Road 16628, Jamaica Beach, TX 77554",amenity=townhall,beach,natural=beach,beach
+us-tx,12467,medium,Bar-B Travel Center,,"108 West I-20, Gordon, TX 76453",amenity=truck_stop,bar,amenity=bar,bar
+us-tx,12468,medium,Bar-B Travel Plaza,Bar B Travel Plaza,"West Interstate 20 108, Gordon, TX 76453",amenity=truck_stop,bar,amenity=bar,bar
+us-tx,12474,medium,CADD Truck Parking Lot,,"4500 E County Rd 130, Midland, TX 79706",amenity=truck_stop,parking,amenity=parking,"parking,truck"
+us-tx,12766,medium,American College of Veterinary Pharmacists - Ttuhsc Dallas,,"5920 Forest Park Rd, Dallas, TX 75235-6400",amenity=university,veterinary,amenity=veterinary,"veterinary,college"
+us-tx,12801,medium,Dance & Theatre,,"1179 Union Cir, Denton, TX 76201",amenity=university,theatre,amenity=theatre,"theatre,dance"
+us-tx,12902,medium,Texas Tech School of Pharmacy,,"5950 Forest Park Rd, Dallas, TX 75235",amenity=university,pharmacy,amenity=pharmacy,"pharmacy,school"
+us-tx,12903,medium,Texas Tech School of Pharmacy,,"4500 S Lancaster Rd, Dallas, TX 75216",amenity=university,pharmacy,amenity=pharmacy,"pharmacy,school"
+us-tx,12904,medium,Texas Tech School of Veterinary Medicine - Mariposa Station,,"807 N Soncy Rd, Amarillo, TX 79124",amenity=university,veterinary,amenity=veterinary,"veterinary,school"
+us-tx,12926,medium,TWU - T. Boone Pickens Institute of Health Sciences (IHSD Dallas Center Campus @ Parkland Hospital),,"5500 Southwestern Medical Ave, Dallas, TX 75235",amenity=university,hospital,amenity=hospital,hospital
+us-tx,13176,medium,Patchwork Pet Resort,,"3518 FM 1997 N, Marshall, TX 75670",amenity=veterinary,resort,leisure=resort,resort
+us-tx,13252,medium,University Animal Hospital,,"2508 Auburn St, Lubbock, TX 79415",amenity=veterinary,university,amenity=university,"university,hospital"
+us-tx,13550,medium,Camp Gladiator - Northlake College,,"5001 N MacArthur Blvd, Irving, TX 75038",club=sport,college,amenity=college,college
+us-tx,13565,medium,College Station Soccer Club,,"3101 Harvey Rd, College Station, TX 77845",club=sport,college,amenity=college,college
+us-tx,13599,medium,Empire Cheer and Dance,Empire Cheer & Dance,"1113 E Austin St, Giddings, TX 78942-3503",club=sport,dance,leisure=dance,dance
+us-tx,13625,medium,Heart Of Texas Cheer And Dance,,"8081 Robinson Industrial Park, Robinson, TX 76706",club=sport,dance,leisure=dance,dance
+us-tx,13650,medium,Kicks and Flips Dance Company,,"5915 FM 314, Ben Wheeler, TX 75754",club=sport,dance,leisure=dance,dance
+us-tx,13681,medium,Midland High School Volleyball Program,,"906 W Illinois Ave, Midland, TX 79701-6154",club=sport,school,amenity=school,school
+us-tx,13687,medium,Mx Matrix Cheer and Dance,,"901 Malone St, Brownwood, TX 76801",club=sport,dance,leisure=dance,dance
+us-tx,13702,medium,Obsession Cheer & Dance,,"8080 E Highway 175 Ste A, Kemp, TX 75143",club=sport,dance,leisure=dance,dance
+us-tx,13706,medium,Palm Valley Gymnastics and Dance,Palm Valley Gymnastics & Dance,"1402 W Jackson St, Harlingen, TX 78550-6046",club=sport,dance,leisure=dance,dance
+us-tx,13740,medium,Sam Houston High School Baseball Booster Club,,"2000 Sam Houston Dr, Arlington, TX 76014-1660",club=sport,school,amenity=school,school
+us-tx,13766,medium,T Bar M Racquet Club,,"Dallas, TX 75240",club=sport,bar,amenity=bar,bar
+us-tx,13847,medium,Bar D Brew house,,"213 N High St, San Saba, TX 76877, San Saba, TX 76877",craft=brewery,bar,amenity=bar,bar
+us-tx,13853,medium,Beach Ball Brewing,,"936 Waldron road, Unit D, Corpus Christi, TX 78418",craft=brewery,beach,natural=beach,beach
+us-tx,13885,medium,Community Beer Co. / Society Spirits & Restaurant,,"Commonwealth Drive 3110, Dallas, TX 75247",craft=brewery,restaurant,amenity=restaurant,restaurant
+us-tx,13898,medium,Eola School,,"Eola, TX 76937",craft=brewery,school,amenity=school,school
+us-tx,13965,medium,Lazy Beach Brewing,,"7522 Bichon Dr #100, Corpus Christi, TX 78414",craft=brewery,beach,natural=beach,beach
+us-tx,13999,high,Old 290 Brewery & Restaurant,,"4064 W US Highway 290, Johnson City, TX 78636",craft=brewery,restaurant,amenity=restaurant,"restaurant,brewery"
+us-tx,14038,medium,Saint Arnold Beer Garden,,"Lyons Ave, Houston, TX 77020",craft=brewery,garden,leisure=garden,garden
+us-tx,14114,high,Windmills — Brewery. Restaurant. Music.,Windmills — Brewery. Restaurant. Musi,"Grandscape Boulevard 5755, The Colony, TX 75056",craft=brewery,restaurant,amenity=restaurant,"restaurant,brewery"
+us-tx,14124,medium,Aerodrome Distilling,,"Aviation Drive 401, Corpus Christi, TX 78418",craft=distillery,aerodrome,aeroway=aerodrome,aerodrome
+us-tx,14337,medium,Country Spring Vineyard And Wine Garden,,"1685 Country Spring Rd, Lorena, TX 76655-3307",craft=winery,garden,leisure=garden,garden
+us-tx,14396,high,Kerrville Hills Winery at Schreiner University,,"2100 E Main St N, Kerrville, TX 78028",craft=winery,university,amenity=university,"university,winery"
+us-tx,14460,high,Red Caboose Winery and Distillery,,"South Avenue G 903, Clifton, TX 76634",craft=winery,distillery,craft=distillery,"distillery,winery"
+us-tx,14488,high,Silver Dollar Winery Hill Country Cabins & RV parking,,"8264 W US Highway 290, Hye, TX 78635",craft=winery,parking,amenity=parking,"parking,winery"
+us-tx,14518,high,The Old Church Winery,Old Church Winery,"700 Main Street, McAllen, TX 78501",craft=winery,church,historic=church,"church,winery"
+us-tx,14530,high,Toddy Blends Winery and Distillery,,"20120 Franz Rd, Katy, TX 77449-3372",craft=winery,distillery,craft=distillery,"distillery,winery"
+us-tx,14536,medium,U bar,,TX,craft=winery,bar,amenity=bar,bar
+us-tx,14612,medium,Northwest Texas Healthcare System Emergency Room,,"1501 Coulter St S, Amarillo, TX 79106-1770",emergency=emergency_ward_entrance,healthcare,amenity=healthcare,healthcare
+us-tx,14623,medium,William P. Clements Jr. University Hospital Emergency Room,,"6201 Harry Hines Blvd, Dallas, TX 75235",emergency=emergency_ward_entrance,university,amenity=university,"university,hospital"
+us-tx,14702,medium,Fisher County Hospital Physical Therapy,Fisher County Physical Therapy,"117 W Sammy Baugh Ave, Rotan, TX 79546-4523",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14764,medium,Mangold Memorial Hospital Physical Therapy,,"320 N Main St, Lockney, TX 79241",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14765,medium,Marshall Physical Therapy Clinic,Marshall Physical Therapy,"908 Bomar St, Marshall, TX 75670",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+us-tx,14766,medium,"McCamey Hospital, Physical Therapy",,"1604 S Burleson, McCamey, TX 79752",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14768,medium,Memorial Hermann Southeast Hospital Physical Therapy,,"5032 Broadway St, Pearland, TX 77581",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14770,medium,Methodist McKinney Hospital Outpatient Physical Therapy,,"6850 Tpc Dr Ste 116, McKinney, TX 75070",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14793,medium,Paris Physical Therapy Clinic,,TX,healthcare=physiotherapist,clinic,amenity=clinic,clinic
+us-tx,14821,medium,"Physical Therapy at St. Joseph Health (Longmire) - College Station, TX","Physical Therapy - St. Joseph Health - College Station, TX","3526 Longmire Dr Ste 102, College Station, TX 77845",healthcare=physiotherapist,college,amenity=college,college
+us-tx,14824,medium,Physical Therapy Clinic - UT Southwestern,,"6011 Harry Hines Boulevard, 3rd Floor, Ste 106, Dallas, TX 75390",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+us-tx,14825,medium,Physical Therapy Clinic of Paris,Physical Therapy Clinic of Pari,"2206 US Highway 82 Byp W, Clarksville, TX 75426",healthcare=physiotherapist,clinic,amenity=clinic,clinic
+us-tx,14865,medium,"San Jacinto Methodist Hospital ( Out Patient Facility,  Physical Therapy)","San Jacinto Methodist Hospital ( Out Patient Facility, Physical Therapy)","2610 North Alexander Drive, Level 1, Baytown, TX 77520",healthcare=physiotherapist,hospital,amenity=hospital,hospital
+us-tx,14915,medium,"Vista Physical Therapy - Little Elm, E. University Blvd.","Vista Physical Therapy-Little Elm, E. University Blvd.","26744 E. University Blvd, Suite 500, Little Elm, TX 76227",healthcare=physiotherapist,university,amenity=university,university
+us-tx,14956,medium,I-69E South Parking Area,,"San Benito, TX 78586",highway=rest_area,parking,amenity=parking,parking
+us-tx,14969,medium,Parking Area,,"Crockett County, 76943",highway=rest_area,parking,amenity=parking,parking
+us-tx,14970,medium,Parking Area I-10 West,,"Sutton, Sonora, TX 76950",highway=rest_area,parking,amenity=parking,parking
+us-tx,15021,medium,Campbell's Store & Cafe,,"339 State Highway 24, Campbell, TX 75422",highway=services,cafe,amenity=cafe,cafe
+us-tx,15089,medium,Walburg Travel Center & Food  Court,Walburg Travel Center & Food Court,"North Interstate 35 4610, Georgetown, TX 78626",highway=services,food_court,amenity=food_court,food_court
+us-tx,15091,medium,Xpress Fuel Travel Center,,"581 Vinton Rd, Vinton, TX 79821",highway=services,fuel,amenity=fuel,fuel
+us-tx,15231,medium,College View Apartments,,"3333 Luella Blvd, La Porte, TX 77571",landuse=residential,college,amenity=college,college
+us-tx,15271,medium,Garden Gate Apts,,"200 W Union Bower Rd, Irving, TX 75061",landuse=residential,garden,leisure=garden,"garden,gate"
+us-tx,15312,medium,marina club,,"1200 Missouri St, Baytown, TX 77520",landuse=residential,marina,leisure=marina,marina
+us-tx,15383,medium,The Chalet Apartments,Chalet Apartments,"951 French St, Irving, TX 75061",landuse=residential,chalet,tourism=chalet,chalet
+us-tx,15449,medium,University Place Apartments,,"911 Bernard St, Denton, TX 76201",landuse=residential,university,amenity=university,university
+us-tx,15484,medium,A.K.A Arcade & Bar,AKA Arcade & Bar,"Red Bluff Road 5626, Pasadena, TX",leisure=amusement_arcade,bar,amenity=bar,bar
+us-tx,15490,medium,"Arcade 92 Retro Arcade, Bar and Restaurant",,"305 E Virginia St, McKinney, TX 75069",leisure=amusement_arcade,restaurant,amenity=restaurant,"restaurant,bar"
+us-tx,15491,medium,Arcade @ Regal Cielo Vista Stadium 18 & RPX,Regal Cielo Vista Stadium 18 & RPX,"Cinema Ridge 2828, San Antonio, TX 78238",leisure=amusement_arcade,stadium,leisure=stadium,stadium
+us-tx,15582,medium,EinStein's Pub and Arcade,EinStein's Pub & Arcade,"West Airport Boulevard 16733, Richmond, 77407",leisure=amusement_arcade,pub,amenity=pub,pub
+us-tx,15584,medium,EXiT Reality VR Cafe,,"16234 TX-205, Terrell, TX 75160",leisure=amusement_arcade,cafe,amenity=cafe,cafe
+us-tx,15616,medium,Lit Arcade Bar,,"South Polk Street 701, Amarillo, TX 79101",leisure=amusement_arcade,bar,amenity=bar,bar
+us-tx,15637,medium,Old School Arcade,,"462 Halsell Rd, Mineral Wells, TX 76067",leisure=amusement_arcade,school,amenity=school,school
+us-tx,15638,medium,Old School Arcade Room,,"1908 W Erwin St, Tyler, TX 75702-4905",leisure=amusement_arcade,school,amenity=school,school
+us-tx,15641,medium,Pinball in the Mall,,"2401 S I-35, Lewisville, TX 75067",leisure=amusement_arcade,mall,shop=mall,mall
+us-tx,15653,medium,PUSH START PLAY Family Entertainment Center,,"South Stemmons Freeway 1165, Lewisville, TX 75067",leisure=amusement_arcade,entertainment,leisure=entertainment,entertainment
+us-tx,15658,medium,Reset Arcade Bar ATX,Reset Arcade Bar,"10402 Menchaca Rd, Austin, TX 78748-2282",leisure=amusement_arcade,bar,amenity=bar,bar
+us-tx,15664,medium,Rubiks Arcade Bar,,"4025 N Mesa St, El Paso, TX 79902",leisure=amusement_arcade,bar,amenity=bar,bar
+us-tx,15677,medium,Taku Cafe Anime Arcade,,"San Antonio, TX 78238",leisure=amusement_arcade,cafe,amenity=cafe,cafe
+us-tx,15679,medium,The Arcade At Parks Mall,,"Arlington, TX",leisure=amusement_arcade,mall,shop=mall,mall
+us-tx,15705,medium,Village Arcade and Bar,Village Bar & Arcade,"2500 King Arthur Blvd, Lewisville, TX 75056-6714",leisure=amusement_arcade,bar,amenity=bar,bar
+us-tx,15800,medium,ATM Emerald Bowl,Emerald Bowl,"Boone Road 9307, Houston, TX 77099",leisure=bowling_alley,atm,amenity=atm,atm
+us-tx,15847,medium,College Bowl,,"College Drive 2424, Texarkana, TX 75501",leisure=bowling_alley,college,amenity=college,college
+us-tx,15862,medium,Dyess Lanes and Deadwood Cafe,,"398 Avenue C, Dyess Air Force Base, TX 79607-1532",leisure=bowling_alley,cafe,amenity=cafe,cafe
+us-tx,15938,medium,Round One Entertainment,,"3811 S Cooper St, Arlington, TX 76015",leisure=bowling_alley,entertainment,leisure=entertainment,entertainment
+us-tx,15956,medium,Stadium Lanes - San Angelo,,"2105 Knickerbocker Rd, San Angelo, TX 76904",leisure=bowling_alley,stadium,leisure=stadium,stadium
+us-tx,15957,medium,Star Bowling Bar & Grill,,"Pinkston Drive 4180, Beaumont, TX 77703",leisure=bowling_alley,bar,amenity=bar,bar
+us-tx,15964,medium,Ten Pin Entertainment,,"1040 S Velasco St, Angleton, TX 77515",leisure=bowling_alley,entertainment,leisure=entertainment,entertainment
+us-tx,15974,medium,Time to Spare Entertainment,,"13027 Highway 105 E, Cut And Shoot, TX 77306",leisure=bowling_alley,entertainment,leisure=entertainment,entertainment
+us-tx,15975,medium,Times Square Entertainment,,"402 W Grand Pkwy S #110, Katy, TX 77494",leisure=bowling_alley,entertainment,leisure=entertainment,entertainment
+us-tx,15981,medium,Twin Pins Bowling Bar,,"1212 E University Dr, Denton, TX 76209-2124",leisure=bowling_alley,bar,amenity=bar,bar
+us-tx,15983,medium,University Lanes,,"1212 E University Dr, Denton, TX 76209",leisure=bowling_alley,university,amenity=university,university
+us-tx,15986,medium,Western Bowl Bar Sports Bar,,"Amarillo, TX",leisure=bowling_alley,bar,amenity=bar,bar
+us-tx,15989,medium,Wildcatter's Bowling and Entertainment,Wildcatters Bowling and Entertainment,"South Main Street 1501, Borger, TX 79007",leisure=bowling_alley,entertainment,leisure=entertainment,entertainment
+us-tx,16007,high,Amber Blanchard's School of Dance,Amber Blanchard School Of Dance,"18815 FM 365 Rd, Beaumont, TX 77705",leisure=dance,school,amenity=school,"school,dance"
+us-tx,16014,high,Avant Garde Theatre of Dance,,"213 W Ennis Ave Ste 500, Ennis, TX 75119",leisure=dance,theatre,amenity=theatre,"theatre,dance"
+us-tx,16097,high,Dottie Hunt School of Dance,,"1611 Pine Tree Rd, Longview, TX 75604",leisure=dance,school,amenity=school,"school,dance"
+us-tx,16126,high,Gildea School of Irish Dance,,"418 Military Dr, Corpus Christi, TX 78418-4221",leisure=dance,school,amenity=school,"school,dance"
+us-tx,16132,high,HappyFeet Dance School & Performance,,"121 W Spring Creek Pkwy Ste 325, Plano, TX 75023",leisure=dance,school,amenity=school,"school,dance"
+us-tx,16140,high,Jana's School of Dance,,"495 Dance Dr, West Columbia, TX 77486-4017",leisure=dance,school,amenity=school,"school,dance"
+us-tx,16146,high,Kennedy Dance Theatre,,"1001 Pineloch Dr, Houston, TX 77062",leisure=dance,theatre,amenity=theatre,"theatre,dance"
+us-tx,16224,medium,Salsa On2 School,,"4902 Golden Quail, San Antonio, TX 78240",leisure=dance,school,amenity=school,school
+us-tx,16335,medium,Box Garden,,"7900 Windrose Ave, Plano, TX 75024",leisure=entertainment,garden,leisure=garden,garden
+us-tx,16337,medium,Buck Stadium,,"603 S Main St, White Deer, TX 79097",leisure=entertainment,stadium,leisure=stadium,stadium
+us-tx,16369,medium,Dance Town Bingo,,"7214 Airline Dr, Houston, TX 77076",leisure=entertainment,dance,leisure=dance,dance
+us-tx,16431,medium,Lindsay Tx. Truck & Tractor Pull & Concerts,,"2228 FM 1199, Gainesville, TX 76240",leisure=entertainment,truck,shop=truck,truck
+us-tx,16536,medium,Texas Casino Parties,,"6333 E Mockingbird Ln Ste 147, Dallas, TX 75214",leisure=entertainment,casino,amenity=casino,casino
+us-tx,16573,medium,Twisted Vision Haunted Attraction,,"7403 Central Fwy N, Wichita Falls, TX 76305-6679",leisure=entertainment,attraction,tourism=attraction,attraction
+us-tx,16580,medium,White Deer Rodeo Dance,,"White Deer, TX",leisure=entertainment,dance,leisure=dance,dance
+us-tx,16611,medium,Count Corabi's Museum,,"912 Blandin St, Fort Worth, TX 76111",leisure=escape_game,museum,tourism=museum,museum
+us-tx,16632,medium,Escape The Room at Woodlands Mall,,"1201 Lake Woodlands Dr Ste 4006, The Woodlands, TX 77380",leisure=escape_game,mall,shop=mall,mall
+us-tx,16693,medium,PanIQ Room Houston And Cocktail Bar,,"1017 Eagle St, Houston, TX 77002-9607",leisure=escape_game,bar,amenity=bar,bar
+us-tx,16710,medium,Starr Entertainment,,"5581 E US Highway 83, Rio Grande City, TX 78582-9725",leisure=escape_game,entertainment,leisure=entertainment,entertainment
+us-tx,16726,medium,The Haunted Hotel - Texas,The Haunted Hotel,"Orleans Street 447, Beaumont, TX 77701",leisure=escape_game,hotel,tourism=hotel,hotel
+us-tx,16811,medium,Body Bar Plano,,"1900 Preston Rd, Plano, TX 75093",leisure=fitness_centre,bar,amenity=bar,bar
+us-tx,16889,medium,Gym @ Museum Place,Museum Place,"3100 W 7th St, Fort Worth, TX 76107",leisure=fitness_centre,museum,tourism=museum,museum
+us-tx,16899,medium,Hilton Garden Inn Gym,Hilton Garden Inn Bar Hilton Garden Inn,"Valley View Lane 2001, Irving, TX 75061",leisure=fitness_centre,garden,leisure=garden,"garden,bar"
+us-tx,16900,medium,Hilton Garden Inn Gym,Hilton Garden Inn,"West President George Bush Turnpike 1001, Richardson, TX 75080",leisure=fitness_centre,garden,leisure=garden,garden
+us-tx,16992,medium,Power Bar Women's Fitness,,"2100 N Greenville Ave Ste 100, Richardson, TX 75082",leisure=fitness_centre,bar,amenity=bar,bar
+us-tx,17053,medium,Camp Gladiator McMillen High School,,"750 N Murphy Rd, Murphy, TX 75094",leisure=fitness_station,school,amenity=school,school
+us-tx,17122,medium,George Bush Presidential Library Gardens,,"College Station, TX",leisure=garden,library,amenity=library,library
+us-tx,17148,high,Juan Navarro High School Community Garden,,,leisure=garden,school,amenity=school,"school,garden"
+us-tx,17173,high,Methodist Hospital Community Garden,,"Dallas, TX 75208",leisure=garden,hospital,amenity=hospital,"hospital,garden"
+us-tx,17191,high,Presbyterian Hospital Meditation Garden,,"1105 Central Expy N, Allen, TX 75013",leisure=garden,hospital,amenity=hospital,"hospital,garden"
+us-tx,17211,high,Southwestern University Community Garden,,"Georgetown, TX 78626",leisure=garden,university,amenity=university,"university,garden"
+us-tx,17231,medium,The Gardens at Texas A&M University,,"578 John Kimbrough Blvd, College Station, TX 77845",leisure=garden,university,amenity=university,university
+us-tx,17261,medium,Apple Rock Course at Horseshoe Bay Resort & Conference Center,,"Horseshoe Bay, TX",leisure=golf_course,resort,leisure=resort,resort
+us-tx,17453,medium,Pine Dunes Resort and Golf Club,,"159 Private Road 7019, Frankston, TX 75763",leisure=golf_course,resort,leisure=resort,resort
+us-tx,17461,medium,Red Wolf Golf Resort,,"27350 Afton Way, Huffman, TX 77336",leisure=golf_course,resort,leisure=resort,resort
+us-tx,17469,medium,Rock Creek Resort Golf Club,Rock Creek Golf Club,"219 Clubhouse Dr, Gordonville, TX 76245-3058",leisure=golf_course,resort,leisure=resort,resort
+us-tx,17555,medium,Aerodrome Ice Skating Complex,,"Willow Place Drive North 8220, Houston, TX 77070",leisure=ice_rink,aerodrome,aeroway=aerodrome,aerodrome
+us-tx,17566,medium,City Rink At Main Street Garden,,"Dallas, TX 75201",leisure=ice_rink,garden,leisure=garden,garden
+us-tx,17589,medium,Plex Entertainment,,"Southwest Parkway 4131, Wichita Falls, TX 76308",leisure=ice_rink,entertainment,leisure=entertainment,entertainment
+us-tx,17669,medium,fuel dock,,,leisure=marina,fuel,amenity=fuel,fuel
+us-tx,17688,high,Holiday Shores Marina & Restaurant,,"51 Sportsman Trl, Coldspring, TX 77331",leisure=marina,restaurant,amenity=restaurant,"restaurant,marina"
+us-tx,17873,medium,Putt Pub,,"307 S Lbj Dr, San Marcos, TX 78666",leisure=miniature_golf,pub,amenity=pub,pub
+us-tx,17883,medium,Seaside Resort Mini-Golf,,"Galveston, TX",leisure=miniature_golf,resort,leisure=resort,resort
+us-tx,17892,medium,The Lucky Shot Bar and Arcade,,"201 S Danville Dr, Abilene, TX 79605",leisure=miniature_golf,bar,amenity=bar,bar
+us-tx,17983,medium,Heard Natural Science Museum & Wildlife Sanctuary,,"1 Nature Pl, McKinney, TX 75069",leisure=nature_reserve,museum,tourism=museum,museum
+us-tx,18430,medium,Alliance Children's Garden,,"1000 Barton Springs Rd, Austin, TX 78704",leisure=playground,garden,leisure=garden,garden
+us-tx,18501,medium,Fire truck/Police Car Park,,"Corsicana, TX 75110",leisure=playground,police,amenity=police,"police,truck"
+us-tx,18502,medium,Firewheel Mall Play Area,,"245 Cedar Sage Dr, Garland, TX 75040",leisure=playground,mall,shop=mall,mall
+us-tx,18586,medium,Mesquite Bible Church Play Ground,,"Mesquite, TX",leisure=playground,church,historic=church,church
+us-tx,18607,medium,Pirate Beach,,"Grapevine, TX",leisure=playground,beach,natural=beach,beach
+us-tx,18711,medium,Arch Ray Winery,,"312 Schmidtzinsky Rd, Fredericksburg, TX 78624",leisure=resort,winery,craft=winery,winery
+us-tx,18736,high,Carter Creek Winery Resort & Spa,,"4064 W US Highway 290, Johnson City, TX 78636",leisure=resort,winery,craft=winery,"winery,resort"
+us-tx,18804,medium,Jamaica Beach Galveston Island,,"16 Mile Rd, Galveston, TX 77554",leisure=resort,beach,natural=beach,beach
+us-tx,18856,medium,Neals Lodges & Cafe,,"20970 TX-127, Concan, TX 78838",leisure=resort,cafe,amenity=cafe,cafe
+us-tx,18959,high,The Villas At Messina Hof Winery & Resort,,"4545 Old Reliance Rd, Bryan, TX 77808-8995",leisure=resort,winery,craft=winery,"winery,resort"
+us-tx,18979,medium,Water Park Villas,,"14702 Compass St, Corpus Christi, TX 78418",leisure=resort,water_park,leisure=water_park,water_park
+us-tx,19005,medium,All 4 Cheer Dance Gymnastics,,"10570 John W Elliott Dr Ste 600, Frisco, TX 75033",leisure=sports_centre,dance,leisure=dance,dance
+us-tx,19050,medium,College Hill Youth Sports,,"East College Street 308, Gunter, TX 75058",leisure=sports_centre,college,amenity=college,college
+us-tx,19055,medium,Dallas College Richland Campus Soccer Stadium,,"Richland East Dr, Dallas, TX 75243",leisure=sports_centre,college,amenity=college,"college,stadium"
+us-tx,19093,medium,Gym University,,"4300 US Highway 259 N, Longview, TX 75605",leisure=sports_centre,university,amenity=university,university
+us-tx,19109,medium,Hill College Gym,,"Hillsboro, TX 76645",leisure=sports_centre,college,amenity=college,college
+us-tx,19173,medium,Republic Gymnastics & Dance,,"21227 FM 529 Rd, Cypress, TX 77433",leisure=sports_centre,dance,leisure=dance,dance
+us-tx,19206,medium,Sugar Land Gymnastics Karate & Dance,,"16215 Lexington Blvd, Sugar Land, TX 77479, Sugar Land, TX 77479",leisure=sports_centre,dance,leisure=dance,dance
+us-tx,19243,medium,The Sports Garden,,East Belt Line Road 1850,leisure=sports_centre,garden,leisure=garden,garden
+us-tx,19261,medium,Weatherford College gym,Weatherford College,"225 College Park Dr, Weatherford, TX 76086",leisure=sports_centre,college,amenity=college,college
+us-tx,19264,medium,Westwood Gymnastics and Dance,,"23333 Taswell Dr, Katy, TX 77494",leisure=sports_centre,dance,leisure=dance,dance
+us-tx,19360,medium,Reynolds MS Basketball Stadium,,"Prosper, TX 75078",leisure=sports_hall,stadium,leisure=stadium,stadium
+us-tx,19508,medium,Horner Ballpark at Dallas Baptist University,,"Dallas, TX",leisure=stadium,university,amenity=university,university
+us-tx,19655,high,University of North Texas Softball Stadium,,"1500 N Bonnie Brae St, Denton, TX 76207",leisure=stadium,university,amenity=university,"university,stadium"
+us-tx,19702,medium,Atascocita Timbers Community Pool & Playground,,"18617 Timbers Dr, Humble, TX 77346",leisure=swimming_pool,playground,leisure=playground,playground
+us-tx,19728,medium,Cinco Ranch Beach Club Pool,Cinco Ranch Beach Club,"3131 S Lake Village Dr, Katy, TX 77450-8677",leisure=swimming_pool,beach,natural=beach,beach
+us-tx,19747,medium,Dallas College North Lake Campus Aquatic Center,,"5001 N MacArthur Blvd, Irving, TX 75038-3804",leisure=swimming_pool,college,amenity=college,college
+us-tx,19761,medium,Extended Stay Hotel Pool,Extended Stay Hotels,"2900 Dallas Pkwy, Plano, TX 75093",leisure=swimming_pool,hotel,tourism=hotel,hotel
+us-tx,19795,medium,Heritage Village Pool and Playground,Heritage Village Playground,"8119 Robertson Dr, Frisco, TX 75036-7821",leisure=swimming_pool,playground,leisure=playground,playground
+us-tx,19804,medium,Horseshoe Bay Resort Yacht Club Pool,Horseshoe Bay Resort Yacht Club Horseshoe Bay Yacht Club,"1009 Horseshoe Bay Blvd, Horseshoe Bay, TX 78657",leisure=swimming_pool,resort,leisure=resort,resort
+us-tx,19805,medium,Hotel Drover Pool,,"Fort Worth, TX 76164",leisure=swimming_pool,hotel,tourism=hotel,hotel
+us-tx,19816,medium,Kings Garden Pool,,,leisure=swimming_pool,garden,leisure=garden,garden
+us-tx,19820,medium,Lakeside Resort Pool - The Tribute,,"Castlebridge Ave & Bridge Ln, The Colony, TX 75056",leisure=swimming_pool,resort,leisure=resort,resort
+us-tx,19833,medium,Magnolia High School Natatorium,,"Magnolia, TX, Magnolia, TX 77354",leisure=swimming_pool,school,amenity=school,school
+us-tx,19871,medium,Pool @ Seabrook Marina,,"Seabrook, TX",leisure=swimming_pool,marina,leisure=marina,marina
+us-tx,19877,medium,Poolside At Settlers Gate,,"Allen, TX 75013",leisure=swimming_pool,gate,unknown=gate,gate
+us-tx,19884,medium,Queen's Gate Pool,,"Frisco, TX 75035",leisure=swimming_pool,gate,unknown=gate,gate
+us-tx,19886,medium,Richland College Pool (Guadalupe),,"12800 Abrams Rd, Dallas, TX 75243",leisure=swimming_pool,college,amenity=college,college
+us-tx,19891,medium,Riverwalk Plaza Hotel pool,Riverwalk Plaza Hotel,"100 Villita St, San Antonio, TX 78205",leisure=swimming_pool,hotel,tourism=hotel,hotel
+us-tx,19894,medium,Rockport Beach - Saltwater Pool,Rockport Beach Saltwater Pool,"Rockport Beach Saltwater Pool, Rockport, TX 78382",leisure=swimming_pool,beach,natural=beach,beach
+us-tx,19931,medium,Summer Creek High School Natatorium,,"Houston, TX 77044",leisure=swimming_pool,school,amenity=school,school
+us-tx,19956,medium,The Tribute Resort Pool,,"7710 Inverness, The Colony, TX 75056",leisure=swimming_pool,resort,leisure=resort,resort
+us-tx,19986,medium,Woodbridge Golf Course Pool,,"7400 Country Club Dr, Sachse, TX 75048",leisure=swimming_pool,golf_course,leisure=golf_course,golf_course
+us-tx,20034,medium,Launch Family Entertainment,,"Houston, TX 77082",leisure=trampoline_park,entertainment,leisure=entertainment,entertainment
+us-tx,20110,medium,BearX Daycation Resort,,"350 Deacon West Dr Ste 100, College Station, TX 77845",leisure=water_park,resort,leisure=resort,resort
+us-tx,20114,medium,Blastenhoff Beach,,"400 S Union Ave, New Braunfels, TX 78130",leisure=water_park,beach,natural=beach,beach
+us-tx,20122,medium,Cabana #11 at Palm Beach,,"Galveston, TX 77554",leisure=water_park,beach,natural=beach,beach
+us-tx,20170,medium,Lighthouse Beach Splash Pad,,"1910 Lighthouse Beach Rd, Port Lavaca, TX 77979-5306",leisure=water_park,beach,natural=beach,beach
+us-tx,20188,medium,Palm Beach,,"galveston, Galveston, TX 77554",leisure=water_park,beach,natural=beach,beach
+us-tx,20189,medium,Palm Beach At Moody Gardens,Moody Gardens Palm Beach,"1 Hope Blvd, Galveston, TX 77554",leisure=water_park,beach,natural=beach,beach
+us-tx,20190,medium,"Palm Beach, Galveston, Texas",,"Galveston, TX",leisure=water_park,beach,natural=beach,beach
+us-tx,20204,medium,Playground,,"Balch Springs, TX",leisure=water_park,playground,leisure=playground,playground
+us-tx,20234,medium,Splash Galveston East Beach,,"Galveston, TX 77550",leisure=water_park,beach,natural=beach,beach
+us-tx,20255,medium,The Anatole Pool & Bar,,"Dallas, TX 75207",leisure=water_park,bar,amenity=bar,bar
+us-tx,20272,high,Volente Beach Resort and Waterpark,Volente Beach Resort & Waterpark,"16107 FM 2769, Volente, TX 78641-6057",leisure=water_park,beach_resort,leisure=beach_resort,"beach_resort,water_park,resort,beach"
+us-tx,20419,high,University Beach,,"Texas A&M University-Corpus Christi, 6300 Ocean Dr, Corpus Christi, TX 78412",natural=beach,university,amenity=university,"university,beach"
+us-tx,20426,medium,33 Restaurant Group,,"2591 Dallas Pkwy Ste 300 Ste 300, Frisco, TX 75034",office=company,restaurant,amenity=restaurant,restaurant
+us-tx,20432,medium,Access Healthcare,,"4300 Alpha Rd Ste 200, Dallas, TX 75244",office=company,healthcare,amenity=healthcare,healthcare
+us-tx,20486,medium,Climax Entertainment,,"16633 Dallas Pkwy Ste 600, Addison, TX 75001",office=company,entertainment,leisure=entertainment,entertainment
+us-tx,20509,medium,Diversified Parking,,"100 N Stanton St, El Paso, TX 79901-1403",office=company,parking,amenity=parking,parking
+us-tx,20517,medium,Eagle Hospital Physicians,,"16000 Dallas Pkwy Ste 450, Dallas, TX 75248",office=company,hospital,amenity=hospital,hospital
+us-tx,20549,medium,Heritage Healthcare Solutions,Heritage Health Solutions,"750 Canyon Dr Ste 120, Coppell, TX 75019",office=company,healthcare,amenity=healthcare,healthcare
+us-tx,20562,medium,Jack Boles Parking,,"8150 Brookriver Dr, Dallas, TX 75247-4053",office=company,parking,amenity=parking,parking
+us-tx,20578,medium,Legacy Valet Parking Services,,"2801 Regal Rd, Plano, TX 75075",office=company,parking,amenity=parking,parking
+us-tx,20597,medium,Muller Entertainment,,"540 Commerce St, Southlake, TX 76092",office=company,entertainment,leisure=entertainment,entertainment
+us-tx,20602,medium,Nbe National Bank Equipment,,"433 National Dr, Rockwall, TX 75032",office=company,bank,amenity=bank,bank
+us-tx,20613,medium,Omnicell Specialty Pharmacy Services Offices,Omnicell Specialty Pharmacy Services,"1620 W Northwest Hwy, Grapevine, TX 76051",office=company,pharmacy,amenity=pharmacy,pharmacy
+us-tx,20621,medium,Paragon Healthcare Home Office,,"3033 W President George Bush Hwy Ste 100, Plano, TX 75075",office=company,healthcare,amenity=healthcare,healthcare
+us-tx,20623,medium,Parking Company of America-Dallas,,"4011 Commerce St, Dallas, TX 75226",office=company,parking,amenity=parking,parking
+us-tx,20680,medium,SWH Mimi's Cafe,,"12201 Merit Dr Ste 900, Dallas, TX 75251",office=company,cafe,amenity=cafe,cafe
+us-tx,20686,medium,The California Beach Co.,,"2505 Lovett Ln, Cedar Park, TX 78613",office=company,beach,natural=beach,beach
+us-tx,20782,medium,College Authority,,"2591 Dallas Pkwy Ste 300, Frisco, TX 75034",office=consulting,college,amenity=college,college
+us-tx,20836,medium,Griffin Pharmacy Consultants,,"4636 W Highway 67, Cleburne, TX 76033",office=consulting,pharmacy,amenity=pharmacy,pharmacy
+us-tx,20843,high,Healthcare Art Consulting,,"2910 Commerce St, Dallas, TX 75226",office=consulting,healthcare,amenity=healthcare,"healthcare,consulting"
+us-tx,20854,medium,Insurance Benefits Team,,"8900 White Settlement Rd Ste 102, Fort Worth, TX 76108",office=consulting,insurance,office=insurance,insurance
+us-tx,20891,medium,Milestone Healthcare Inc,MileStone Healthcare,"275 W Campbell Rd, Richardson, TX 75080-3560",office=consulting,healthcare,amenity=healthcare,healthcare
+us-tx,20938,medium,Sam Houston State University Small Business Development Center,,"1 Financial Plz Ste 300, Huntsville, TX 77340",office=consulting,university,amenity=university,university
+us-tx,20940,medium,SBDC at Blinn College,Blinn College SBDC,"108 Blinn Blvd, Brenham, TX 77833",office=consulting,college,amenity=college,college
+us-tx,20974,medium,The College Concept,,"3419 Westminster Ave Ste 316, Dallas, TX 75205",office=consulting,college,amenity=college,college
+us-tx,20975,medium,The Fountainhead: College Admissions Advising,,"4753 Old Bent Tree Ln, Dallas, TX 75287",office=consulting,college,amenity=college,college
+us-tx,20987,medium,Truck Consultant1,,"3108 Andrew Ct, Bedford, TX 76021",office=consulting,truck,shop=truck,truck
+us-tx,21115,medium,Melange Gallery of Salons,,"400 W Parkwood Ave, Friendswood, TX 77546",office=coworking,gallery,tourism=gallery,gallery
+us-tx,21378,medium,Direct Placement Apartment Staffing,,"8204 Elmbrook Dr Ste 170, Dallas, TX 75247",office=employment_agency,apartment,tourism=apartment,apartment
+us-tx,21451,medium,Lone Star Apartment Services,,"3410 Basswood Blvd, Fort Worth, TX 76137",office=employment_agency,apartment,tourism=apartment,apartment
+us-tx,21472,medium,Midwest Consulting Group,,"222 Las Colinas Blvd W Ste 747, Irving, TX 75039",office=employment_agency,consulting,office=consulting,consulting
+us-tx,21474,medium,N2S Healthcare,,"2805 Dallas Pkwy, Plano, TX 75093-8709",office=employment_agency,healthcare,amenity=healthcare,healthcare
+us-tx,21489,medium,Penn Apartment Staffing,,"2000 E Lamar Blvd Ste 600, Arlington, TX 76006",office=employment_agency,apartment,tourism=apartment,apartment
+us-tx,21504,medium,Point To Point Consulting,,"4910 Kentington Dr, Alvin, TX 77511",office=employment_agency,consulting,office=consulting,consulting
+us-tx,21511,medium,"Radiology, Imaging, Staffing, & Consulting (RISC)",,"2074 S Houston Ave, Humble, TX 77396",office=employment_agency,consulting,office=consulting,consulting
+us-tx,21639,medium,Beachtowne Beach,,"Galveston, TX",office=estate_agent,beach,natural=beach,beach
+us-tx,21865,medium,Tatum Hood Home Selling Team @ Coldwell Banker Residential Brokerage,,"6301 Gaston Ave, Dallas, TX 75214-3922",office=estate_agent,residential,landuse=residential,residential
+us-tx,21891,medium,Toni Sams Real Estate Consulting And Service,,"2611 Cross Timbers Rd, Flower Mound, TX 75028",office=estate_agent,consulting,office=consulting,consulting
+us-tx,21978,medium,College Station City Hall,,"Texas Avenue South 1101, College Station, TX 77840",office=government,college,amenity=college,college
+us-tx,22037,medium,Harris County Courthouse Bay Area Annex,Harris County Courthouse Annex,"16603 Buccaneer Ln, Houston, TX 77062",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22044,medium,Henderson County Courthouse Annex,,"460 S Broad St, Chandler, TX 75758-2154",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22059,medium,Jim Fonteno courthouse annex,,"14350 Wallisville Rd Ste 102, Houston, TX 77049",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22103,medium,NOAA's Flower Garden Banks National Marine Sanctuary,NOAA - Flower Garden Banks National Marine Sanctuary,"4700 Avenue U, Galveston, TX 77551-6015",office=government,garden,leisure=garden,garden
+us-tx,22115,medium,pech rd courthouse,Pech Court House,"Pech Rd, Houston, TX 77055",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22126,medium,Sabine County Courthouse Annex,Sabine County Courthouse,"213 Market St, Hemphill, TX 75948",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22145,medium,"Sunrise Beach, Tx",,"Sunrise Beach Village, TX",office=government,beach,natural=beach,beach
+us-tx,22202,medium,Walker County Courthouse Annex,,"Huntsville, TX 77340",office=government,courthouse,amenity=courthouse,courthouse
+us-tx,22341,high,"Gallagher Insurance, Risk Management & Consulting",,"12750 Merit Dr Ste 1000, Dallas, TX 75251",office=insurance,consulting,office=consulting,"consulting,insurance"
+us-tx,22342,high,"Gallagher Insurance, Risk Management & Consulting",,"2221 Lakeside Blvd Ste 750, Richardson, TX 75082",office=insurance,consulting,office=consulting,"consulting,insurance"
+us-tx,22508,medium,United Healthcare Student Resources,,"2301 W Plano Pkwy, Plano, TX 75075-8402",office=insurance,healthcare,amenity=healthcare,healthcare
+us-tx,22752,medium,SS Notary and Law Office,SS Notary & Law Office,"3603 Fredericksburg Rd, San Antonio, TX 78201-3964",office=lawyer,notary,office=notary,notary
+us-tx,23031,high,Notary Public and Insurance Consultation Agent,,"7021 Myrtle St, Houston, TX 77087-1772",office=notary,insurance,office=insurance,"insurance,notary"
+us-tx,23082,high,Stellar Consulting & Notary LLC,,"24624 I 45 N Ste 200, Spring, TX 77386",office=notary,consulting,office=consulting,"consulting,notary"
+us-tx,23108,high,Tye's Notary and Consulting LLC,,"3626 N Hall St Ste 610, Dallas, TX 75219",office=notary,consulting,office=consulting,"consulting,notary"
+us-tx,23123,medium,ABA Vibe - Early Intervention Autism ABA Therapy Clinic & In-home,,"1675 Republic Pkwy, Mesquite, TX 75150",office=therapist,clinic,amenity=clinic,clinic
+us-tx,23207,medium,"Changes Counseling and Consulting Cherie McGahee MSW, LCSW",,"122 Fulton St, Pittsburg, TX 75686-1636",office=therapist,consulting,office=consulting,consulting
+us-tx,23223,medium,Cowtown Pediatrix Clinic,,"4011 Benbrook Hwy Ste C, Fort Worth, TX 76116",office=therapist,clinic,amenity=clinic,clinic
+us-tx,23241,medium,"East Texas Counseling & Consulting Services: Lorie Hershberger, LPC",,"106 S Jefferson Ave Ste 103, Mount Pleasant, TX 75455",office=therapist,consulting,office=consulting,consulting
+us-tx,23278,medium,Jabber Talk Speech and Consulting,,"941 N Coleman St, Prosper, TX 75078-2301",office=therapist,consulting,office=consulting,consulting
+us-tx,23308,medium,Matt Bedell Counseling and Consulting,,"202 S Austin Dr, Allen, TX 75013-2736",office=therapist,consulting,office=consulting,consulting
+us-tx,23317,medium,Narrow Gate Therapy,,"212 E Broadway St, Prosper, TX 75078-2935",office=therapist,gate,unknown=gate,gate
+us-tx,23333,medium,Pinnacle of Purpose Counseling and Consulting,,"11200 Broadway St, Pearland, TX 77584-0085",office=therapist,consulting,office=consulting,consulting
+us-tx,23460,medium,Dallas Zoo Station (DART Rail),,"614 S. Ewing Ave., Dallas, TX 75203",public_transport=station,zoo,tourism=zoo,zoo
+us-tx,23474,medium,Downtown Garland Bus Station,,"Garland, TX",public_transport=station,bus_station,amenity=bus_station,bus_station
+us-tx,23478,medium,EaDo/Stadium,,,public_transport=station,stadium,leisure=stadium,stadium
+us-tx,23479,medium,Eado/Stadium Light Rail Station,METRORail EaDo/Stadium Station,"Texas Ave & Bastrop St, Houston, TX 77003",public_transport=station,stadium,leisure=stadium,stadium
+us-tx,23565,medium,METRORail Hermann Park / Rice University Station,,"Fannin St & Sunset Blvd, Houston, TX 77005",public_transport=station,university,amenity=university,university
+us-tx,23573,medium,METRORail Memorial Hermann Hospital / Houston Zoo (Southbound) Station,METRORail Memorial Hermann Hospital / Houston Zoo (Northbound) Station,"Fannin St, Houston, TX 77030",public_transport=station,hospital,amenity=hospital,"hospital,zoo"
+us-tx,23575,medium,METRORail Museum District (Southbound) Station,METRORail Museum District (Northbound) Station,"San Jacinto St, Houston, TX 77004",public_transport=station,museum,tourism=museum,museum
+us-tx,23582,medium,METRORail Robertson Stadium / UH / TSU Station,MetroRail - Robertson Stadium/UH/TSU Station,"Scott St, Houston, TX 77004",public_transport=station,stadium,leisure=stadium,stadium
+us-tx,23583,medium,Metrorail Stadium Park / Astrodome,,"2 NRG Prkwy, Houston, TX 77054",public_transport=station,stadium,leisure=stadium,stadium
+us-tx,23586,medium,METRORail UH South / University Oaks Station,,"Wheeler St, Houston, TX 77204",public_transport=station,university,amenity=university,university
+us-tx,23587,medium,METRORail University of Houston-Downtown Station,,"1 Main St, Houston, TX 77002",public_transport=station,university,amenity=university,university
+us-tx,23590,medium,METRORail-Memorial Hermann/HSTN Zoo,,"6420 Fannin St, Houston, TX 77030-1511",public_transport=station,zoo,tourism=zoo,zoo
+us-tx,23594,medium,Museum District (northbound),,,public_transport=station,museum,tourism=museum,museum
+us-tx,23597,medium,North Lake College station,,"Irving, TX",public_transport=station,college,amenity=college,college
+us-tx,23598,medium,North Lake College Station (DART Rail),,"1770 W Walnut Hill Ln, Irving, TX 75038",public_transport=station,college,amenity=college,college
+us-tx,23620,medium,Stadium Park/Astrodome,,"8250 Fannin St, Houston, TX 77054",public_transport=station,stadium,leisure=stadium,stadium
+us-tx,23621,medium,Terminal A Subway Station,,"Houston, TX 77032",public_transport=station,terminal,aeroway=terminal,terminal
+us-tx,23631,medium,University of Dallas Station (DART Rail),,"1951 E. John Carpenter Fwy., Irving, TX 75062",public_transport=station,university,amenity=university,university
+us-tx,23849,medium,Kolache 360 Bakehouse & Cafe,Kolache 360 Bakehouse,"5330 Sienna Pkwy, Missouri City, TX 77459-1087",shop=bakery,cafe,amenity=cafe,cafe
+us-tx,23899,medium,Panadería “ El Cafe de Edny”,,"4507 Treaschwig Rd, Spring, TX 77373",shop=bakery,cafe,amenity=cafe,cafe
+us-tx,23932,medium,Sugar Rush Cake Gallery Too - Pearland,,"9811 Broadway St Ste 117, Pearland, TX 77584",shop=bakery,gallery,tourism=gallery,gallery
+us-tx,24030,medium,198 Truck and Auto Sales,,"7128 State Highway 198, Canton, TX 75103-4689",shop=car,truck,shop=truck,truck
+us-tx,24056,medium,Bar-W Ford Tulia,,"901 NW 6th St, Tulia, TX 79088",shop=car,bar,amenity=bar,bar
+us-tx,24332,medium,4 Wheel Parts – Off Road Truck & Jeep 4x4 Parts,,"3001 East Plano Parkway St. 400, Plano, TX 75074",shop=car_parts,truck,shop=truck,truck
+us-tx,24338,medium,Able Auto and Truck Parts,Able Auto & Truck Parts,"608 Development Dr, Plano, TX 75074-8344",shop=car_parts,truck,shop=truck,truck
+us-tx,24348,medium,Auto & Truck Parts,,"17968 FM 2493, Flint, TX 75762",shop=car_parts,truck,shop=truck,truck
+us-tx,24432,medium,Eagle Truck and Auto Parts,,"7501 US Business Highway 287, Kennedale, TX 76060-7622",shop=car_parts,truck,shop=truck,truck
+us-tx,24444,medium,Huntsville Auto & Truck Salvage,,"3010 State Highway 19, Huntsville, TX 77320",shop=car_parts,truck,shop=truck,truck
+us-tx,24446,medium,I 35 Truck & Auto Parts,,"3741 S Burleson Blvd, Alvarado, TX 76009",shop=car_parts,truck,shop=truck,truck
+us-tx,24489,medium,"NAPA Auto Parts - Xpress Auto and Truck Supply, Inc.",,"1303 Century Way, Wylie, TX 75098",shop=car_parts,truck,shop=truck,truck
+us-tx,24654,medium,Auto Clinic and Full Service Car Wash,Auto Clinic & Full Service Car Wash,"Mountain Creek Parkway 7539, Dallas, TX 75249",shop=car_repair,car_wash,amenity=car_wash,"car_wash,clinic"
+us-tx,24657,medium,Auto Excel Lube & Car Wash,,"4015 Sycamore School Rd, Fort Worth, TX 76133",shop=car_repair,car_wash,amenity=car_wash,car_wash
+us-tx,24882,medium,Rio Medina Truck & Auto Repair and Marine,,"4396 FM 471 N, Rio Medina, TX 78066",shop=car_repair,truck,shop=truck,truck
+us-tx,25059,medium,Jos A. Bank,,"101 Whistlestop Way, Fairview, TX 75069",shop=clothes,bank,amenity=bank,bank
+us-tx,25060,medium,Jos. A. Bank,,"4234 Oak Lawn Ave awk st, Dallas, TX 75219",shop=clothes,bank,amenity=bank,bank
+us-tx,25346,medium,ATM C And S Mini Mart,C & S Mini Mart C And S Mini Mart,"107 E Broad St, Mansfield, TX 76063",shop=convenience,atm,amenity=atm,atm
+us-tx,25347,medium,ATM Louisiana Chicken Food Mart,Louisiana Chicken Food Mart Louisiana Chicken Mart,Wichita Street 5130,shop=convenience,atm,amenity=atm,atm
+us-tx,25601,medium,Good Thyme Garden,,"300 Garden Ct, Round Rock, TX 78664",shop=cosmetics,garden,leisure=garden,garden
+us-tx,25624,medium,MAC @ Parks mall,,"Arlington, TX",shop=cosmetics,mall,shop=mall,mall
+us-tx,25777,medium,Clinique Cosmetics Dillard's Hulen Mall,,"4850 Overton Ridge Blvd, Fort Worth, TX 76132-1932",shop=department_store,cosmetics,shop=cosmetics,"cosmetics,mall"
+us-tx,25808,medium,JC Penney Deerbrook Mall #2739,,"20131 US-59, Humble, TX 77338-2305",shop=department_store,mall,shop=mall,mall
+us-tx,25836,medium,JCPenney Broadway Square Mall Apparel & Accessories,,"4401 S Broadway, Tyler, TX 75703",shop=department_store,mall,shop=mall,mall
+us-tx,25837,medium,JCPenney North East Mall Apparel & Accessories,,"1101 Melbourne Dr Ste 5000, Hurst, TX 76053",shop=department_store,mall,shop=mall,mall
+us-tx,26000,medium,Target Grocery,,"7003 S Broadway Ave, Tyler, TX 75703-4737",shop=department_store,grocery,shop=grocery,grocery
+us-tx,26061,medium,Antique Mall of Mansfield,Mansfield Antique Mall,"920 N Main St, Mansfield, TX 76063-1509",shop=general_shop,mall,shop=mall,mall
+us-tx,26113,medium,Lone Star College University Park Bookstore,Lone Star College - University Park Lone Star College University Park,"Tomball Parkway 20515, Houston, TX 77070",shop=general_shop,university,amenity=university,"university,college"
+us-tx,26194,medium,Western Gallery The,The Western Gallery,"87200 Interstate 20, Santo, TX 76472-3859",shop=general_shop,gallery,tourism=gallery,gallery
+us-tx,26198,medium,Walmart Garden Center,,"3801 W State Highway 31, Corsicana, TX 75110",shop=general_shop,garden,leisure=garden,garden
+us-tx,26200,medium,Speranza Design Gallery,,"6121 W Park Blvd Ste A217, Plano, TX 75093",shop=general_shop,gallery,tourism=gallery,gallery
+us-tx,26210,medium,Fringe Color Bar & Salon,,"713 E Pecan St, Celina, TX 75009",shop=general_shop,bar,amenity=bar,bar
+us-tx,26286,medium,Austin Shoe Hospital,,"8211 Burnet Rd, Austin, TX 78757",shop=general_shop,hospital,amenity=hospital,hospital
+us-tx,26319,medium,Lunar Ink Gallery Tattoo Shop & Piercing Studio,,"24706 Loop 494, Porter, TX 77365",shop=general_shop,gallery,tourism=gallery,gallery
+us-tx,26364,medium,Amigos Marketplace,,"Dallas, TX",shop=grocery,marketplace,amenity=marketplace,marketplace
+us-tx,26369,medium,ATM Fresh By Brookshires,,"5100 I-30, Fate, TX 75189",shop=grocery,atm,amenity=atm,atm
+us-tx,26370,medium,ATM Spring Market,Spring Market,"North Third Street 416, Grandview, TX 76050",shop=grocery,atm,amenity=atm,atm
+us-tx,26371,medium,ATM Spring Market,Spring Market,"East Pine Street 440, Frankston, TX 75763",shop=grocery,atm,amenity=atm,atm
+us-tx,26418,medium,Brookshire Food & Pharmacy,,"205 W Frank St # 33, Grand Saline, TX 75140",shop=grocery,pharmacy,amenity=pharmacy,pharmacy
+us-tx,26505,medium,Kroger Marketplace,,"1252 N. Preston Rd., Prosper, TX 75078",shop=grocery,marketplace,amenity=marketplace,marketplace
+us-tx,26644,medium,Wooltari Mall,,"Carrollton, TX 75006",shop=grocery,mall,shop=mall,mall
+us-tx,26969,medium,Canton Marketplace,,"North Trade Days Boulevard 1455, Canton, TX 75103",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,26974,medium,Castale Hill Market Place,Castle Hills Marketplace,"6225 N Josey Ln, Lewisville, TX 75056",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,26982,high,College Park Mall,,"3500 W 7th Ave, Corsicana, TX 75110-3881",shop=mall,college,amenity=college,"college,mall"
+us-tx,26987,medium,Conroe Marketplace,,"I-45 frontage @ FM 3083, Conroe, TX 77303",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,27000,medium,Eldorado Market Place,Eldorado Marketplace,"11999 Dallas Pkwy, Frisco, TX 75033-4272",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,27008,medium,Frisco Marketplace,,"7010 Preston Rd, Frisco, TX 75034",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,27146,medium,Terminal C Shopping Plaza,,"Terminal C, Houston, TX 77032",shop=mall,terminal,aeroway=terminal,terminal
+us-tx,27154,medium,The Marketplace at Highland Village,,"3060 Justin Rd Farm # 407, Highland Village, TX 75077",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,27155,high,The OL’Queen Theatre Vendor Mall-Indoor Flea Market,,"108 S Church St, Ferris, TX 75125",shop=mall,theatre,amenity=theatre,"theatre,mall"
+us-tx,27182,high,University Center Mall,,"Hereford University Center, Arlington, TX 76010",shop=mall,university,amenity=university,"university,mall"
+us-tx,27183,medium,University Commons,,"13525 University Blvd., University Commons, Sugar Land, TX 77479-4919",shop=mall,university,amenity=university,university
+us-tx,27184,medium,University Park Plaza,,"3205 N University Dr, Nacogdoches, TX 75965-2683",shop=mall,university,amenity=university,university
+us-tx,27185,medium,University Park Village,,"1612 S University Dr, Fort Worth, TX 76107",shop=mall,university,amenity=university,university
+us-tx,27192,medium,Waxahachie Marketplace,,"Waxahachie, TX 75165, TX 75165",shop=mall,marketplace,amenity=marketplace,marketplace
+us-tx,27225,medium,Brookshire Food & Pharmacy,,"519 E Yeagua St # 75, Groesbeck, TX 76642",shop=supermarket,pharmacy,amenity=pharmacy,pharmacy
+us-tx,27247,medium,Brookshire's Food & Pharmacy,,"5 N 14th St, Haskell, TX 79521",shop=supermarket,pharmacy,amenity=pharmacy,pharmacy
+us-tx,27248,medium,Brookshire's Food & Pharmacy,,"13157 US Highway 271, Tyler, TX 75708",shop=supermarket,pharmacy,amenity=pharmacy,pharmacy
+us-tx,27374,medium,Kroger Marketplace,,"Eva Street 20168, Montgomery, TX 77356",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27375,medium,Kroger Marketplace,,"3400 FM 407 E, Bartonville, TX 76226",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27376,medium,Kroger Marketplace,,"4750 W Bailey Boswell Rd, Fort Worth, TX 76179",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27377,medium,Kroger Marketplace,,"Marketplace Boulevard 500, Forney, TX 75126",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27378,medium,Kroger Marketplace,,"5101 W. Sublett Rd., Arlington, TX 76017",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27385,medium,Lowes Marketplace,,"505 S Highway 207, Spearman, TX 79081",shop=supermarket,marketplace,amenity=marketplace,marketplace
+us-tx,27411,medium,Super 1 Foods & Discount Pharmacy,,"East Marshall Avenue 1217, Longview, TX 75601",shop=supermarket,pharmacy,amenity=pharmacy,pharmacy
+us-tx,27455,medium,Walmart Bakery,,"2100 Se Loop 410, San Antonio, TX 78220",shop=supermarket,bakery,shop=bakery,bakery
+us-tx,27456,medium,Walmart Bakery,,"800 James Bowie Dr, New Boston, TX 75570",shop=supermarket,bakery,shop=bakery,bakery
+us-tx,27692,high,Rocky Mountain Truck Stop,,"12633 Research Blvd, Austin, TX 78759",shop=truck,truck_stop,amenity=truck_stop,"truck_stop,truck"
+us-tx,27718,high,Rush Truck Centers - College Station,,"2801 N Earl Rudder Fwy, Bryan, TX 77803",shop=truck,college,amenity=college,"college,truck"
+us-tx,28005,medium,Valley Forge Interests Truck Parking and Mechanic Diesel,,"1903 Beaumont Hwy, Crosby, TX 77532-7832",shop=truck_repair,parking,amenity=parking,"parking,truck"
+us-tx,28157,medium,Heintschel Truck Tire Center,,"Hampton Road 1802, Texarkana, TX 75503",shop=tyres,truck,shop=truck,truck
+us-tx,28165,medium,Hospital Tires 2,Hospital Tires,"20336 FM 1314 Rd, Porter, TX 77365",shop=tyres,hospital,amenity=hospital,hospital
+us-tx,28209,medium,Moore's Truck Tire Center,,"15275 FM 968 W, Longview, TX 75602",shop=tyres,truck,shop=truck,truck
+us-tx,28326,medium,Brickner Guest House,,"243 Emu Ln, Fredericksburg, TX 78624",tourism=apartment,guest_house,tourism=guest_house,guest_house
+us-tx,28345,medium,Galveston Beach Condos,,"9520 Seawall Blvd, Galveston, TX 77554",tourism=apartment,beach,natural=beach,beach
+us-tx,28371,medium,Resting Beach Face Condo - RBF,,"14721 Whitecap Blvd, Corpus Christi, TX 78418-7711",tourism=apartment,beach,natural=beach,beach
+us-tx,28387,medium,South Padre Marina Condominium,,"6201 Padre Blvd, South Padre Island, TX 78597-7715",tourism=apartment,marina,leisure=marina,marina
+us-tx,28389,medium,stayAPT Suites College Station,,"3051 Plaza Centre Ct, Bryan, TX 77802",tourism=apartment,college,amenity=college,college
+us-tx,28404,medium,West Beach Grand,,"Galveston, TX 77554",tourism=apartment,beach,natural=beach,beach
+us-tx,28487,medium,Daffy's School Bus Express,,"Six Flags Fiesta Texas, 17000 Ih-10 W, San Antonio, TX 78256",tourism=attraction,school,amenity=school,school
+us-tx,28636,medium,San Antonio Zoo Eagle Train Ride,,"3910 N St Marys St, San Antonio, TX 78212",tourism=attraction,zoo,tourism=zoo,zoo
+us-tx,28663,medium,Sweet Eats Adventure Farm & Petting Zoo,,"TX 29 East 14400, Georgetown, TX 78626",tourism=attraction,zoo,tourism=zoo,zoo
+us-tx,28710,medium,Train Depot @ The Austin Zoo,,"10982-11376 Rawhide Trail, Austin, TX 78736",tourism=attraction,zoo,tourism=zoo,zoo
+us-tx,28732,medium,Zoo Carousel,,"3903 N Saint Marys St, San Antonio, TX 78212",tourism=attraction,zoo,tourism=zoo,zoo
+us-tx,28736,medium,BATL Ranch RV Resort,,"657 FM 339, Mount Calm, TX 76673",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28751,medium,Browders Marina And Campgrounds,,"1333 Fm 3278, Coldspring, TX 77331",tourism=camp_site,marina,leisure=marina,marina
+us-tx,28805,medium,Hickory Creek Park Front Gate,,"Hickory Creek, TX",tourism=camp_site,gate,unknown=gate,gate
+us-tx,28815,medium,JB's RV Resort,,"FM 315 South 2870, Chandler, TX 75758",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28833,medium,Lakeview Camping Resort,,"8389 Private Road 2412, Ore City, TX 75683",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28846,medium,Marina Village Resort,,"176 Westwood Dr E, Trinity, TX 75862",tourism=camp_site,marina,leisure=marina,"marina,resort"
+us-tx,28887,medium,Sargent Beach,,"Sargeant Bch, Bay City, TX 77414",tourism=camp_site,beach,natural=beach,beach
+us-tx,28896,medium,Shirley Creek Marina,,"23177 FM 226, Etoile, TX 75944-7646",tourism=camp_site,marina,leisure=marina,marina
+us-tx,28905,medium,Spring Creek RV Resort,,"13390 County Road 4134, Tyler, TX 75704",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28907,medium,Starry Night RV Resort,,"Kennedale New Hope Road 4513, Fort Worth, TX 76140",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28909,medium,Sun Country Resort,,"255 Suncountry Dr, Whitney, TX 76692",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28911,medium,Sunrise Beach,,"Mathis, TX",tourism=camp_site,beach,natural=beach,beach
+us-tx,28928,medium,Tranquil Waters RV Resort,,"8730 FM 455, Sanger, TX 76266-2684",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28933,medium,United Pentecostal Church Camp Ground,,"River Road 5620, Amarillo, TX 79108",tourism=camp_site,church,historic=church,church
+us-tx,28945,medium,West Gate RV Park,,"10850 Highway 199 W, Poolville, TX 76487",tourism=camp_site,gate,unknown=gate,gate
+us-tx,28948,medium,White Oak RV Resort,,"5568 State Highway 37 N, Clarksville, TX 75426-6654",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28951,medium,Wind Point Park RV Resort & Campground,,"6553 State Park Road 55, Lone Oak, TX 75453",tourism=camp_site,resort,leisure=resort,resort
+us-tx,28985,medium,Beaumont RV Park & Marina,Beaumont RV & Marina,"560 Marina St, Beaumont, TX 77703",tourism=caravan_site,marina,leisure=marina,marina
+us-tx,29027,medium,Dellanera Park Beach,,"10901 Texas Independence Trl, Galveston, TX 77554-8774",tourism=caravan_site,beach,natural=beach,beach
+us-tx,29119,medium,Marina Bay Rv Resort,,"925 Marina Bay Drive (FM 2094), Kemah, TX 77565",tourism=caravan_site,marina,leisure=marina,"marina,resort"
+us-tx,29138,medium,On the Beach RV Park,,"907 Access Road 1-A, Port Aransas, TX 78373-6134",tourism=caravan_site,beach,natural=beach,beach
+us-tx,29202,medium,Sunset Cove Marina- Campground & RV Resort,"Sunset Cove Marina, Campground & Resort","3001 FM 2859, Corsicana, TX 75109",tourism=caravan_site,marina,leisure=marina,"marina,resort"
+us-tx,29251,medium,Willow Beach RV Park & Marina,,"1239 Willow Beach Rd, Graford, TX 76449",tourism=caravan_site,marina,leisure=marina,"marina,beach"
+us-tx,29330,medium,Daniel Beach Fine Art,,"1703 Indian Shores Rd, Crosby, TX 77532",tourism=gallery,beach,natural=beach,beach
+us-tx,29571,medium,Beach House in Alpine,,"North 8th Street 906, Alpine, TX 79830",tourism=guest_house,beach,natural=beach,beach
+us-tx,29610,medium,Decatur Courthouse Suites,,"103 W Main St, Decatur, TX 76234",tourism=guest_house,courthouse,amenity=courthouse,courthouse
+us-tx,29716,medium,Red Gate Inn,,"811 N Church St, McKinney, TX 75069",tourism=guest_house,gate,unknown=gate,gate
+us-tx,29760,medium,The Beach House,,"Rockport, TX 78382",tourism=guest_house,beach,natural=beach,beach
+us-tx,29771,medium,The Courthouse Inn Bed & Breakfast,Courthouse Inn Bed & Breakfast Courthouse Inn Bed and Breakfast,"North Walnut Street 506, Clarksville, TX 75426",tourism=guest_house,courthouse,amenity=courthouse,courthouse
+us-tx,29901,medium,Dove Nest Guest House,,"701 N Houston St, Granbury, TX 76048",tourism=holiday_rental,guest_house,tourism=guest_house,guest_house
+us-tx,29976,medium,Lucky Star Ranch Guest House,,"8106 Ranch Road 1631, Fredericksburg, TX 78624-6076",tourism=holiday_rental,guest_house,tourism=guest_house,guest_house
+us-tx,29987,medium,Old Parsonage Guest House,,"1113 Hall Ave, Seabrook, TX 77586",tourism=holiday_rental,guest_house,tourism=guest_house,guest_house
+us-tx,30051,medium,Tarpley Guesthouse,,"164 Thomas Creek Rd, Tarpley, TX 78883",tourism=holiday_rental,guest_house,tourism=guest_house,guest_house
+us-tx,30134,medium,Aloft Dallas Arlington Entertainment District,,"East Lamar Boulevard 2140, Arlington, TX 76006",tourism=hotel,entertainment,leisure=entertainment,entertainment
+us-tx,30266,medium,Holiday Inn Express & Suites Arlington North – Stadium Area,"Holiday Inn Express & Suites Arlington North Stadium Area, Holiday Inn Express and Suites Arlington North",Brookhollow Plaza Drive 1024,tourism=hotel,stadium,leisure=stadium,stadium
+us-tx,30280,medium,Holiday Inn Express and Suites Abilene Mall South,Holiday Inn Express & Suites Abilene Mall South,"3112 S Clack St, Abilene, TX 79606-2203",tourism=hotel,mall,shop=mall,mall
+us-tx,30297,medium,Hyatt House Bryan / College Station,HYATT HOUSE BRYAN/COLLEGE STATION,"3062 Wildflower Dr, null, BRYAN, TX 77802",tourism=hotel,college,amenity=college,college
+us-tx,30328,medium,La Quinta Inn & Suites by Wyndham McAllen La Plaza Mall,La Quinta Inn & Suites McAllen La Plaza Mall,"1120 South 10th Street, McAllen, TX 78501",tourism=hotel,mall,shop=mall,mall
+us-tx,30332,medium,La Quinta Inn & Suites Denton - University Drive,,"N Interstate 35;I 35 4465, Denton, TX 76207",tourism=hotel,university,amenity=university,university
+us-tx,30400,medium,Staybridge Suites Tyler University Area,,"2759 McDonald Rd, Tyler, TX 75701",tourism=hotel,university,amenity=university,university
+us-tx,30476,medium,Chalet Inn,,"North Eastern Avenue 610, Groom, TX 79039",tourism=motel,chalet,tourism=chalet,chalet
+us-tx,30592,high,"Motel 6 Bryan, TX - College Station",Motel 6 Bryan - College Station,"3113 Highway 21 East, Bryan, TX 77803",tourism=motel,college,amenity=college,"college,motel"
+us-tx,30680,medium,Super 8 by Wyndham Waco/Mall area TX,,"Woodway Drive 6624, Woodway, TX 76712",tourism=motel,mall,shop=mall,mall
+us-tx,30692,medium,The Chalet Inn,,"610 Eastern Ave, Groom, TX 79039",tourism=motel,chalet,tourism=chalet,chalet
+us-tx,30812,high,Ellis County African American Hall of Fame Museum and Library,Ellis County African American Hall Fame Museum & Library,"441 Dr Martin Luther King Jr Blvd, Waxahachie, TX 75165-3861",tourism=museum,library,amenity=library,"library,museum"
+us-tx,30824,high,Frankston Depot Library & Museum,,"201 Lurline St, Frankston, TX 75763",tourism=museum,library,amenity=library,"library,museum"
+us-tx,30838,high,Grand Saline Old School Museum,,"701 N Green St, Grand Saline, TX 75140",tourism=museum,school,amenity=school,"school,museum"
+us-tx,30871,high,Johnson County Courthouse Museum,Johnson County Courthouse Palacio de Justicia del Condado de Johnson,"North Main Street 2, Cleburne, TX 76033",tourism=museum,courthouse,amenity=courthouse,"courthouse,museum"
+us-tx,30904,high,Museum of Texas Tech University,,"4th Street 3301, Lubbock, TX 79409",tourism=museum,university,amenity=university,"university,museum"
+us-tx,30919,high,North Texas Masonic Historical Museum and Library,North Texas Masonic Historical Museum & Library,"1414 J Ave, Plano, TX 75074-6225",tourism=museum,library,amenity=library,"library,museum"
+us-tx,30926,high,Old Post Office Museum and Art Center,Old Post Office Museum Art Center,"510 3rd St, Graham, TX 76450",tourism=museum,post_office,amenity=post_office,"post_office,museum"
+us-tx,30927,high,Old School Museum,,"West Houston Street 111, Dayton, TX 77535",tourism=museum,school,amenity=school,"school,museum"
+us-tx,30980,medium,T J's Bar,,"2300 W Sealy Ave # 1462, Monahans, TX 79756",tourism=museum,bar,amenity=bar,bar
+us-tx,31071,medium,The Carnival at Ridgmar Mall,,"1888 Green Oaks Rd, Fort Worth, TX 76116-1707",tourism=theme_park,mall,shop=mall,mall
+us-tx,31074,medium,Universal Kids Resort,,"Frisco, TX",tourism=theme_park,resort,leisure=resort,resort
+us-tx,31091,medium,Baylor University Bear Habitat,,"1250 S 5th St, Waco, TX 76706",tourism=zoo,university,amenity=university,university
+us-tx,31144,medium,Happy Tails Entertainment,,"328 Mustang Crossing Dr, Pipe Creek, TX 78063",tourism=zoo,entertainment,leisure=entertainment,entertainment
+us-tx,31165,medium,Richard Friedrich Aquarium,,"3903 N Saint Marys St, San Antonio, TX 78212",tourism=zoo,aquarium,tourism=aquarium,aquarium
+us-tx,31178,high,The Exotic Resort Zoo,Exotic Resort Zoo,"235 Zoo Trl, Johnson City, TX 78636-4465",tourism=zoo,resort,leisure=resort,"resort,zoo"
